@@ -1,0 +1,266 @@
+{
+  "@@locale": "en",
+  "appName": "Flutter Base Source",
+  "@appName": {
+    "description": "The name of the application"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "hello": "Hello {name}",
+  "@hello": {
+    "description": "Greeting message with user name",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "forgotPassword": "Forgot password?",
+  "@forgotPassword": {
+    "description": "Forgot password link text"
+  },
+  "signUp": "Sign Up",
+  "@signUp": {
+    "description": "Sign up button text"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "firstName": "First Name",
+  "@firstName": {
+    "description": "First name field label"
+  },
+  "lastName": "Last Name",
+  "@lastName": {
+    "description": "Last name field label"
+  },
+  "submit": "Submit",
+  "@submit": {
+    "description": "Submit button text"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "search": "Search",
+  "@search": {
+    "description": "Search placeholder text"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile screen title"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language settings label"
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme settings label"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode toggle label"
+  },
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode toggle label"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Generic error message"
+  },
+  "success": "Success",
+  "@success": {
+    "description": "Generic success message"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button text"
+  },
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button text"
+  },
+  "no": "No",
+  "@no": {
+    "description": "No button text"
+  },
+  "errorInvalidEmail": "Invalid email address",
+  "@errorInvalidEmail": {
+    "description": "Error message for invalid email"
+  },
+  "errorPasswordTooShort": "Password must be at least {minLength} characters",
+  "@errorPasswordTooShort": {
+    "description": "Error message for password too short",
+    "placeholders": {
+      "minLength": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "errorPasswordsDoNotMatch": "Passwords do not match",
+  "@errorPasswordsDoNotMatch": {
+    "description": "Error message when passwords don't match"
+  },
+  "errorRequiredField": "This field is required",
+  "@errorRequiredField": {
+    "description": "Error message for required field"
+  },
+  "errorNetworkConnection": "Network connection error. Please check your internet connection.",
+  "@errorNetworkConnection": {
+    "description": "Error message for network issues"
+  },
+  "errorServerError": "Server error. Please try again later.",
+  "@errorServerError": {
+    "description": "Error message for server errors"
+  },
+  "errorUnauthorized": "Unauthorized. Please login again.",
+  "@errorUnauthorized": {
+    "description": "Error message for unauthorized access"
+  },
+  "confirmDelete": "Are you sure you want to delete this item?",
+  "@confirmDelete": {
+    "description": "Confirmation message for delete action"
+  },
+  "itemsCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "description": "Display count of items",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "updatedAt": "Updated at {date}",
+  "@updatedAt": {
+    "description": "Last update timestamp",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      }
+    }
+  },
+  "baseApp": "Base App",
+  "@baseApp": {
+    "description": "App title"
+  },
+  "welcomeToBaseApp": "Welcome to Base App",
+  "@welcomeToBaseApp": {
+    "description": "Welcome message for base app"
+  },
+  "baseAppDescription": "This is a Flutter application template following Clean Architecture principles with environment configuration.",
+  "@baseAppDescription": {
+    "description": "Description of the base app"
+  },
+  "cleanArchitecture": "Clean Architecture",
+  "@cleanArchitecture": {
+    "description": "Clean Architecture title"
+  },
+  "cleanArchitectureDescription": "Organized with clear separation of concerns",
+  "@cleanArchitectureDescription": {
+    "description": "Description of clean architecture"
+  },
+  "modularStructure": "Modular Structure",
+  "@modularStructure": {
+    "description": "Modular structure title"
+  },
+  "modularStructureDescription": "Built with reusable packages",
+  "@modularStructureDescription": {
+    "description": "Description of modular structure"
+  },
+  "bestPractices": "Best Practices",
+  "@bestPractices": {
+    "description": "Best practices title"
+  },
+  "bestPracticesDescription": "Follows Flutter and Dart conventions",
+  "@bestPracticesDescription": {
+    "description": "Description of best practices"
+  },
+  "environmentConfiguration": "Environment Configuration",
+  "@environmentConfiguration": {
+    "description": "Environment configuration section title"
+  },
+  "flavor": "Flavor",
+  "@flavor": {
+    "description": "Flavor label"
+  },
+  "appNameLabel": "App Name",
+  "@appNameLabel": {
+    "description": "App name label"
+  },
+  "apiUrl": "API URL",
+  "@apiUrl": {
+    "description": "API URL label"
+  },
+  "apiTimeout": "API Timeout",
+  "@apiTimeout": {
+    "description": "API timeout label"
+  },
+  "logging": "Logging",
+  "@logging": {
+    "description": "Logging label"
+  },
+  "analytics": "Analytics",
+  "@analytics": {
+    "description": "Analytics label"
+  },
+  "crashlytics": "Crashlytics",
+  "@crashlytics": {
+    "description": "Crashlytics label"
+  },
+  "enabled": "Enabled",
+  "@enabled": {
+    "description": "Enabled status"
+  },
+  "disabled": "Disabled",
+  "@disabled": {
+    "description": "Disabled status"
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "servers": {
+        "figma": {
+            "url": "https://mcp.figma.com/mcp",
+            "type": "http"
+        },
+        "stitch": {
+            "url": "https://stitch.googleapis.com/mcp",
+            "type": "http",
+            "headers": {
+                "Accept": "application/json",
+                "X-Goog-Api-Key": "${input:stitchApiKey}"
+            }
+        },
+    },
+    "inputs": [
+        {
+            "id": "stitchApiKey",
+            "type": "promptString",
+            "description": "API key for authenticating with the Stitch API",
+            "password": true
+        }
+    ]
+}

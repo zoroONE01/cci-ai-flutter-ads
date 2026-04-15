@@ -1,0 +1,7 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.profile-staging.xcconfig"
+#include "Flutter/Generated.xcconfig"
+
+// Staging Environment Configuration - Profile
+PRODUCT_BUNDLE_IDENTIFIER = com.example.baseApp.staging
+APP_DISPLAY_NAME = Base App Staging
+FLUTTER_FLAVOR = staging

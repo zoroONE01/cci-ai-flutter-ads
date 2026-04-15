@@ -1,0 +1,33 @@
+name: core_firebase
+description: Firebase integration layer with auth, analytics, crashlytics, messaging, and firestore
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core dependencies
+  core:
+    path: ../core
+  core_domain:
+    path: ../core_domain
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  firebase_analytics: ^12.0.4
+  firebase_crashlytics: ^5.0.4
+  firebase_messaging: ^16.0.4
+  cloud_firestore: ^6.1.0
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.10.1

@@ -1,0 +1,16 @@
+# Dart
+.dart_tool/
+build/
+.packages
+pubspec.lock
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

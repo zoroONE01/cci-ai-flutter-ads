@@ -1,0 +1,122 @@
+name: flutter_base_source
+
+packages:
+  - src/apps/**
+  - src/packages/**
+  - src/tools
+
+command:
+  bootstrap:
+    runPubGetInParallel: false
+
+  version:
+    branch: main
+    message: "chore(release): publish packages"
+
+sdkPath: .fvm/flutter_sdk
+
+scripts:
+  # Analyze all packages
+  analyze:
+    description: Run Dart analyzer in all packages
+    run: melos exec -- dart analyze .
+
+  # Scaffold a new monorepo project from a template
+  new:
+    description: Create a new state management template project
+    run: dart run src/tools/bin/new_project.dart new
+
+  # Scaffold a new feature package
+  feature:
+    description: Create a new feature package with Clean Architecture
+    run: dart run src/tools/bin/new_feature.dart create
+
+  # Scaffold a new app
+  app:
+    description: Create a new Flutter app with Clean Architecture
+    run: dart run src/tools/bin/new_app.dart create
+
+  # Format all packages
+  format:
+    description: Format all packages
+    run: melos exec -- dart format .
+
+  # Check format
+  format:check:
+    description: Check format in all packages
+    run: melos exec -- dart format --set-exit-if-changed .
+
+  # Run tests in all packages
+  test:
+    description: Run tests in all packages
+    run: melos exec --fail-fast -- flutter test
+    packageFilters:
+      dirExists: test
+
+  # Run tests with coverage
+  test:coverage:
+    description: Run tests with coverage in all packages
+    run: melos exec --fail-fast -- flutter test --coverage
+    packageFilters:
+      dirExists: test
+
+  # Clean all packages
+  clean:
+    description: Clean all packages
+    run: melos exec --concurrency=1 -- flutter clean
+
+  # Get dependencies for all packages
+  get:
+    description: Get dependencies in all packages
+    run: melos exec --concurrency=1 -- flutter pub get
+
+  # Upgrade dependencies
+  upgrade:
+    description: Upgrade dependencies in all packages
+    run: melos exec --concurrency=1 -- flutter pub upgrade
+
+  # Upgrade dependencies (major versions)
+  upgrade-major:
+    description: Upgrade dependencies to major versions in all packages
+    run: melos exec --concurrency=1 -- flutter pub upgrade --major-versions
+
+  # Check for outdated dependencies
+  outdated:
+    description: Check for outdated dependencies
+    run: melos exec --concurrency=1 -- flutter pub outdated
+
+  # Build runner for all packages that need it
+  build:
+    description: Run build_runner in packages that need it
+    run: melos exec -- dart run build_runner build --delete-conflicting-outputs
+    packageFilters:
+      dependsOn: "build_runner"
+
+  # Watch build runner
+  watch:
+    description: Watch build_runner in packages that need it
+    run: melos exec -- dart run build_runner watch --delete-conflicting-outputs
+    packageFilters:
+      dependsOn: "build_runner"
+
+  # Lint all packages
+  lint:
+    description: Run lint checks
+    run: melos exec -- flutter analyze
+
+  # Fix lint issues
+  lint:fix:
+    description: Fix lint issues
+    run: melos exec -- dart fix --apply
+
+  # Generate coverage report
+  coverage:
+    description: Generate coverage report
+    run: |
+      melos exec --fail-fast -- flutter test --coverage
+      melos exec -- genhtml coverage/lcov.info -o coverage/html
+    packageFilters:
+      dirExists: test
+
+ide:
+  intellij: true

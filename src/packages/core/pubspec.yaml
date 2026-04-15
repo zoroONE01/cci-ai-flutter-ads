@@ -1,0 +1,35 @@
+name: core
+description: Core utilities, extensions, and common functionality
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Network
+  dio: ^5.9.0
+  connectivity_plus: ^7.0.0
+
+  # Serialization
+  json_annotation: ^4.9.0
+
+  # Storage
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+
+  # Utils
+  logger: ^2.6.2
+  intl: ^0.20.2
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.12
+  json_serializable: ^6.11.1
