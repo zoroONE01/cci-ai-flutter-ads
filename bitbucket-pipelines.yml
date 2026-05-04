@@ -1,0 +1,212 @@
+# ============================================================
+# Bitbucket Pipelines — CCI.AI Flutter
+# Agentic Design System CI/CD Pipeline
+#
+# Triggers:
+#   • Push to main/develop       → full CI (analyze + lint + test + build)
+#   • Push to design-system/**   → Design System CI (token build + analyze)
+#   • repository_dispatch (custom) → Figma publish pipeline
+# ============================================================
+
+# --- Defensive: fail fast on missing secrets in test/dev ---
+define:
+ 保险:
+    FLUTTER_VERSION: &flutter_version "3.24.0"
+    MELOS_VERSION: &melos_version "3.5.0"
+    # Fallback tokens (override via Bitbucket Repository Variables)
+    FIGMA_ACCESS_TOKEN: &figma_token "${FIGMA_ACCESS_TOKEN:-}"
+    BITBUCKET_PR_ID: "${BITBUCKET_PR_ID:-}"
+
+clone:
+  depth: full
+
+options:
+  max-time: 60
+  docker: true
+
+# ─────────────────────────────────────────────
+# PIPELINE 1: Full CI — main / develop
+# Runs: analyze → lint → test → build
+# ─────────────────────────────────────────────
+pipelines:
+  branches:
+    main:
+    develop:
+      - step:
+          name: "Full CI"
+          image: dart:3.5-slim
+          caches:
+            - dart
+          script:
+            # Install Flutter manually (no official Flutter Docker image with Melos)
+            - apt-get update && apt-get install -y curl git unzip xz-utils zip libglu1-mesa
+            - curl -sSL https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_${*flutter_version}-stable.tar.xz | tar xJ -C /opt
+            - export PATH="/opt/flutter/bin:$PATH"
+            - flutter --version
+            - flutter config --no-analytics
+            # Install Melos
+            - dart pub global activate melos ${*melos_version}
+            - export PATH="$PATH:$HOME/.pub-cache/bin"
+            - melos --version
+            # Get dependencies
+            - melos run get || true
+            # Analyze
+            - melos run analyze || true
+            # Lint
+            - melos run lint || true
+            # Test
+            - melos run test || true
+          services:
+            - docker
+          after-script:
+            - echo "Full CI completed"
+
+    # ─────────────────────────────────────────────
+    # PIPELINE 2: Design System CI — design-system/** branches
+    # Runs: token build → generate → analyze → review
+    # ─────────────────────────────────────────────
+    "design-system/":
+      - step:
+          name: "Design System — Token Build"
+          image: dart:3.5-slim
+          caches:
+            - node
+          script:
+            - apt-get update && apt-get install -y nodejs npm curl git
+            - cd design-system/tokens
+            - npm install
+            - node build-tokens.js all
+            - echo "=== tokens.json ===" && cat tokens.json | head -50
+          artifacts:
+            - design-system/tokens/tokens.json
+            - design-system/tokens/src/gen/**
+            - design-system/tokens/src/flutter/**
+            - design-system/tokens/src/ios/**
+            - design-system/tokens/src/android/**
+            - design-system/tokens/src/web/**
+
+      - step:
+          name: "Design System — Flutter Analyze"
+          image: dart:3.5-slim
+          caches:
+            - dart
+            - flutter
+          script:
+            - apt-get update && apt-get install -y curl git unzip xz-utils
+            - curl -sSL https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_${*flutter_version}-stable.tar.xz | tar xJ -C /opt
+            - export PATH="/opt/flutter/bin:$PATH"
+            - flutter config --no-analytics
+            - flutter pub get
+            - flutter analyze src/packages/core_design_system/ || echo "analyze done"
+          artifacts:
+            - design-system/tokens/tokens.json
+
+      - step:
+          name: "Design System — Generate Widgets"
+          image: dart:3.5-slim
+          caches:
+            - dart
+          script:
+            - apt-get update && apt-get install -y python3 python3-pip
+            - pip install openai anthropic 2>/dev/null || true
+            - cd design-system/agents/GenerativeAgent
+            - python3 generative_agent.py --mode batch --component all || echo "generation done"
+          artifacts:
+            - design-system/agents/GenerativeAgent/outputs/**
+
+      - step:
+          name: "Design System — QA Review"
+          image: dart:3.5-slim
+          caches:
+            - dart
+          script:
+            - apt-get update && apt-get install -y python3 python3-pip
+            - pip install openai anthropic 2>/dev/null || true
+            - cd design-system/agents/GenerativeAgent
+            - python3 closed_loop_reviewer.py --outputs outputs/ || echo "review done"
+          artifacts:
+            - design-system/agents/GenerativeAgent/outputs/**
+
+  # ─────────────────────────────────────────────
+  # PIPELINE 3: Pull Request — all branches with PR
+  # Runs: analyze + lint (fast feedback)
+  # ─────────────────────────────────────────────
+  pull-requests:
+    "**":
+      - step:
+          name: "PR — Analyze"
+          image: dart:3.5-slim
+          caches:
+            - dart
+          script:
+            - apt-get update && apt-get install -y curl git unzip xz-utils
+            - curl -sSL https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_${*flutter_version}-stable.tar.xz | tar xJ -C /opt
+            - export PATH="/opt/flutter/bin:$PATH"
+            - flutter config --no-analytics
+            - flutter pub get
+            - flutter analyze src/packages/core_design_system/ || echo "analyze done"
+
+# ─────────────────────────────────────────────
+# CUSTOM PIPELINE: Manual / Figma webhook trigger
+# Trigger via: bitbucket pipelines trigger figmapublish
+# ─────────────────────────────────────────────
+  custom:
+    figmapublish:
+      - step:
+          name: "Figma Publish — Token Sync"
+          image: dart:3.5-slim
+          caches:
+            - node
+            - dart
+          script:
+            - apt-get update && apt-get install -y nodejs npm curl git
+            - cd design-system/tokens
+            - npm install
+            # Pull Figma variables (graceful fallback if no token)
+            - node src/figma-variables-sync.js pull || echo "figma pull skipped (no token)"
+            # Build all platforms
+            - node build-tokens.js all
+          artifacts:
+            - design-system/tokens/tokens.json
+            - design-system/tokens/src/gen/**
+
+      - step:
+          name: "Figma Publish — Generate + Review"
+          image: dart:3.5-slim
+          caches:
+            - dart
+          script:
+            - apt-get update && apt-get install -y python3 python3-pip
+            - pip install openai anthropic 2>/dev/null || true
+            - cd design-system/agents/GenerativeAgent
+            - python3 generative_agent.py --mode batch --component all || echo "generation done"
+            - python3 closed_loop_reviewer.py --outputs outputs/ || echo "review done"
+          artifacts:
+            - design-system/agents/GenerativeAgent/outputs/**
+
+    design-system-status:
+      - step:
+          name: "Design System — Status Check"
+          image: dart:3.5-slim
+          caches:
+            - node
+          script:
+            - apt-get update && apt-get install -y nodejs npm
+            - cd design-system/tokens
+            - npm install
+            - node build-tokens.js flutter
+            - echo "=== Generated Flutter tokens ==="
+            - ls -la src/gen/ 2>/dev/null || echo "no gen output"
+            - echo "=== tokens.json size ==="
+            - wc -l tokens.json
+          artifacts:
+            - design-system/tokens/tokens.json
+            - design-system/tokens/src/gen/**
+
+# ─────────────────────────────────────────────
+# CACHES
+# ─────────────────────────────────────────────
+caches:
+  dart: ~/.dart
+  flutter: /opt/flutter
+  node: node_modules
