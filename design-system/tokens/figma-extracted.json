@@ -1,0 +1,492 @@
+{
+  "fileKey": "1O6qQncl8HXD1ZhmVNhQXI",
+  "fileName": "App 5.0 (Copy)",
+  "specPageId": "30951:3794946",
+  "componentsPageId": "2:4482",
+  "globalStyles": {
+    "s1": "#ffffff",
+    "s2": "#000000",
+    "s3": "#f5f7fd",
+    "s4": "#1a1a1a"
+  },
+  "specPageComponents": [
+    {
+      "id": "30952:3802506",
+      "name": "Tìm Gần Đây API",
+      "type": "frame",
+      "bounds": {"height": 1506, "width": 1720},
+      "position": {"x": 4064, "y": 67865},
+      "childCount": 2
+    },
+    {
+      "id": "30953:3804159",
+      "name": "Icon Loading Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -10398}
+    },
+    {
+      "id": "30953:3804290",
+      "name": "Icon Loading Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -10398}
+    },
+    {
+      "id": "30953:3804305",
+      "name": "Icon Loading API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -10398}
+    },
+    {
+      "id": "30953:3804391",
+      "name": "Icon Loading Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -10398}
+    },
+    {
+      "id": "30953:3804427",
+      "name": "Icon Loading Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -10398}
+    },
+    {
+      "id": "30953:3804500",
+      "name": "Frame 34534 Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -8692}
+    },
+    {
+      "id": "30953:3804592",
+      "name": "Frame 34534 Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -8692}
+    },
+    {
+      "id": "30953:3804615",
+      "name": "Frame 34534 API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -8692}
+    },
+    {
+      "id": "30953:3804701",
+      "name": "Frame 34534 Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -8692}
+    },
+    {
+      "id": "30953:3804869",
+      "name": "Frame 34534 Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -8692}
+    },
+    {
+      "id": "30953:3805097",
+      "name": "Search Result Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -6664}
+    },
+    {
+      "id": "30953:3805150",
+      "name": "Search Result Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -6664}
+    },
+    {
+      "id": "30953:3805169",
+      "name": "Search Result API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -6664}
+    },
+    {
+      "id": "30953:3805255",
+      "name": "Search Result Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -6664}
+    },
+    {
+      "id": "30953:3805423",
+      "name": "Search Result Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -6664}
+    },
+    {
+      "id": "30953:3805675",
+      "name": "Brand Info Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -4874}
+    },
+    {
+      "id": "30953:3805737",
+      "name": "Brand Info Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -4874}
+    },
+    {
+      "id": "30953:3805756",
+      "name": "Brand Info API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -4874}
+    },
+    {
+      "id": "30953:3805842",
+      "name": "Brand Info Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -4874}
+    },
+    {
+      "id": "30953:3806010",
+      "name": "Brand Info Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -4874}
+    },
+    {
+      "id": "30953:3806207",
+      "name": "bank logo Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -3106}
+    },
+    {
+      "id": "30953:3806251",
+      "name": "bank logo Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -3106}
+    },
+    {
+      "id": "30953:3806269",
+      "name": "bank logo API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -3106}
+    },
+    {
+      "id": "30953:3806355",
+      "name": "bank logo Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -3106}
+    },
+    {
+      "id": "30953:3806391",
+      "name": "bank logo Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -3106}
+    },
+    {
+      "id": "30953:3806425",
+      "name": "bank logo Voice",
+      "type": "frame",
+      "position": {"x": 29136, "y": -3106}
+    },
+    {
+      "id": "30953:3806464",
+      "name": "mobile wallet Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": -1674}
+    },
+    {
+      "id": "30953:3806508",
+      "name": "mobile wallet Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": -1674}
+    },
+    {
+      "id": "30953:3806526",
+      "name": "mobile wallet API",
+      "type": "frame",
+      "position": {"x": 23376, "y": -1674}
+    },
+    {
+      "id": "30953:3806612",
+      "name": "mobile wallet Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": -1674}
+    },
+    {
+      "id": "30953:3806648",
+      "name": "mobile wallet Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": -1674}
+    },
+    {
+      "id": "30953:3806682",
+      "name": "mobile wallet Voice",
+      "type": "frame",
+      "position": {"x": 29136, "y": -1674}
+    },
+    {
+      "id": "30953:3807165",
+      "name": "_ Icon component Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": 340}
+    },
+    {
+      "id": "30953:3807209",
+      "name": "_ Icon component Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": 340}
+    },
+    {
+      "id": "30953:3807227",
+      "name": "_ Icon component API",
+      "type": "frame",
+      "position": {"x": 23376, "y": 340}
+    },
+    {
+      "id": "30953:3807313",
+      "name": "_ Icon component Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": 340}
+    },
+    {
+      "id": "30953:3807349",
+      "name": "_ Icon component Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": 340}
+    },
+    {
+      "id": "30953:3807383",
+      "name": "_ Icon component Voice",
+      "type": "frame",
+      "position": {"x": 29136, "y": 340}
+    },
+    {
+      "id": "30953:3807422",
+      "name": "Đính kèm Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": 2074}
+    },
+    {
+      "id": "30953:3807466",
+      "name": "Đính kèm Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": 2074}
+    },
+    {
+      "id": "30953:3807482",
+      "name": "Đính kèm API",
+      "type": "frame",
+      "position": {"x": 23376, "y": 2074}
+    },
+    {
+      "id": "30953:3807568",
+      "name": "Đính kèm Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": 2074}
+    },
+    {
+      "id": "30953:3807604",
+      "name": "Đính kèm Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": 2074}
+    },
+    {
+      "id": "30953:3807638",
+      "name": "Đính kèm Voice",
+      "type": "frame",
+      "position": {"x": 29136, "y": 2074}
+    },
+    {
+      "id": "30953:3807677",
+      "name": "Tìm Gần Đây Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": 3780}
+    },
+    {
+      "id": "30953:3807721",
+      "name": "Tìm Gần Đây Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": 3780}
+    },
+    {
+      "id": "30953:3807737",
+      "name": "Tìm Gần Đây API",
+      "type": "frame",
+      "position": {"x": 23376, "y": 3780}
+    },
+    {
+      "id": "30953:3807823",
+      "name": "Tìm Gần Đây Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": 3780}
+    },
+    {
+      "id": "30953:3807859",
+      "name": "Tìm Gần Đây Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": 3780}
+    },
+    {
+      "id": "30953:3807893",
+      "name": "Tìm Gần Đây Voice",
+      "type": "frame",
+      "position": {"x": 29188, "y": 3780}
+    },
+    {
+      "id": "30953:3807932",
+      "name": "iPhone 375x812 Light Default Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": 5486}
+    },
+    {
+      "id": "30953:3807975",
+      "name": "iPhone 375x812 Light Default Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": 5486}
+    },
+    {
+      "id": "30953:3807990",
+      "name": "iPhone 375x812 Light Default API",
+      "type": "frame",
+      "position": {"x": 23376, "y": 5486}
+    },
+    {
+      "id": "30953:3808076",
+      "name": "iPhone 375x812 Light Default Color",
+      "type": "frame",
+      "position": {"x": 25322, "y": 5486}
+    },
+    {
+      "id": "30953:3808112",
+      "name": "iPhone 375x812 Light Default Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": 5486}
+    },
+    {
+      "id": "30953:3808146",
+      "name": "iPhone 375x812 Light Default Voice",
+      "type": "frame",
+      "position": {"x": 29188, "y": 5486}
+    },
+    {
+      "id": "30953:3808185",
+      "name": "Home Indicator Anatomy",
+      "type": "frame",
+      "position": {"x": 19536, "y": 7192}
+    },
+    {
+      "id": "30961:3810197",
+      "name": "Home Indicator Property",
+      "type": "frame",
+      "position": {"x": 21456, "y": 7192}
+    },
+    {
+      "id": "30961:3810384",
+      "name": "Home Indicator API",
+      "type": "frame",
+      "position": {"x": 23376, "y": 7192}
+    },
+    {
+      "id": "30961:3810542",
+      "name": "Home Indicator Color",
+      "type": "frame",
+      "position": {"x": 25296, "y": 7192}
+    },
+    {
+      "id": "30961:3810646",
+      "name": "Home Indicator Structure",
+      "type": "frame",
+      "position": {"x": 27216, "y": 7192}
+    },
+    {
+      "id": "30961:3810758",
+      "name": "Home Indicator Voice",
+      "type": "frame",
+      "position": {"x": 29136, "y": 7192}
+    },
+    {
+      "id": "30962:3810885",
+      "name": "Uu dai Nhan Hang Anatomy",
+      "type": "frame",
+      "position": {"x": 0, "y": 8954}
+    },
+    {
+      "id": "30962:3810943",
+      "name": "Uu dai Nhan Hang Property",
+      "type": "frame",
+      "position": {"x": 1920, "y": 8954}
+    },
+    {
+      "id": "30962:3811044",
+      "name": "Uu dai Nhan Hang API",
+      "type": "frame",
+      "position": {"x": 3840, "y": 8954}
+    },
+    {
+      "id": "30962:3811166",
+      "name": "Uu dai Nhan Hang Color",
+      "type": "frame",
+      "position": {"x": 5760, "y": 8954}
+    },
+    {
+      "id": "30962:3811236",
+      "name": "Uu dai Nhan Hang Structure",
+      "type": "frame",
+      "position": {"x": 7680, "y": 8954}
+    },
+    {
+      "id": "30962:3811309",
+      "name": "Uu dai Nhan Hang Voice",
+      "type": "frame",
+      "position": {"x": 9600, "y": 8954}
+    },
+    {
+      "id": "30970:1488066",
+      "name": "Profile - New",
+      "type": "frame",
+      "position": {"x": 31788, "y": 32023}
+    },
+    {
+      "id": "30983:393745",
+      "name": "Frame 38570",
+      "type": "frame",
+      "position": {"x": 1920, "y": 18240}
+    },
+    {
+      "id": "31145:1840710",
+      "name": "375x812 - Order Tracking",
+      "type": "frame",
+      "position": {"x": 0, "y": 100}
+    },
+    {
+      "id": "31145:1840717",
+      "name": "375x812 - Order Tracking",
+      "type": "frame",
+      "position": {"x": 31788, "y": 32023}
+    }
+  ],
+  "componentsPageComponents": [
+    {
+      "id": "31055:1316325",
+      "name": "AI Chat Bubble Components",
+      "type": "section",
+      "children": [
+        {
+          "id": "31055:1316326",
+          "name": "AI Chat Bubble / Overview",
+          "type": "frame",
+          "children": [
+            {"id": "31055:1316354", "name": "Light", "type": "frame"},
+            {"id": "31055:1316361", "name": "Dark", "type": "frame"},
+            {"id": "31055:1316368", "name": "Hover", "type": "frame"},
+            {"id": "31055:1316375", "name": "Active", "type": "frame"}
+          ]
+        },
+        {
+          "id": "31055:1316332",
+          "name": "AI Chat Bubble / Variants Source",
+          "type": "frame",
+          "children": [
+            {"id": "31055:1316353", "name": "AI Chat Bubble", "type": "component_set"}
+          ]
+        }
+      ]
+    }
+  ],
+  "spacingSystem": {
+    "base": 160,
+    "paddingLarge": 88,
+    "paddingMedium": 84,
+    "paddingSmall": 16
+  },
+  "cornerRadius": {
+    "frame": 108,
+    "card": 12
+  }
+}
