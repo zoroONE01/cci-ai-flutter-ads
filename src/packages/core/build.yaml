@@ -1,0 +1,14 @@
+targets:
+  $default:
+    builders:
+      retrofit_generator:
+        enabled: true
+        options:
+          # Generate Retrofit API clients
+          case_sensitive_type_name: true
+      json_serializable:
+        enabled: true
+        options:
+          explicit_to_json: true
+          any_map: true
+          checked: true

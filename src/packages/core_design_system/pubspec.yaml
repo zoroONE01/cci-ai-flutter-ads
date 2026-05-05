@@ -1,0 +1,71 @@
+name: core_design_system
+description: Reusable UI components and design tokens
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Responsive design
+  flutter_screenutil: ^5.9.3
+
+  # SVG support
+  flutter_svg: ^2.0.10+1
+
+  # Lottie animations
+  lottie: ^3.1.2
+
+  # Cached network images
+  cached_network_image: ^3.4.1
+
+  # Google fonts
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Build runner for code generation
+  build_runner: ^2.4.13
+  flutter_gen_runner: ^5.7.0
+
+  # Widgetbook for component documentation
+  widgetbook: ^3.10.0
+  widgetbook_generator: ^3.10.0
+
+# Flutter configuration
+flutter:
+  # Enable plugin support
+  uses-material-design: true
+
+  # Asset configuration
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/lottie/
+
+  # Font configuration
+  # NOTE: font files were not present in the repo for this package (assets/fonts/).
+  # If you want to ship custom fonts, add font files under assets/fonts/ and
+  # uncomment the section below or add entries here. For now the font section
+  # is omitted to avoid build failures when assets are missing.
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec

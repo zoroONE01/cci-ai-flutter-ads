@@ -1,0 +1,297 @@
+name: Design System CI
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - "design-system/**"
+      - ".github/workflows/design-system-ci.yml"
+  pull_request:
+    branches: [main, develop]
+    paths:
+      - "design-system/**"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Pipeline mode"
+        required: true
+        default: "generate"
+        type: choice
+        options:
+          - status
+          - full
+          - generate
+      component:
+        description: "Component to generate (for generate mode)"
+        required: false
+        default: "rating_stars"
+        type: string
+  # Figma Variables → GitHub webhook trigger
+  # Payload: { "event_type": "figma-variables-updated" }
+  # Set FIGMA_ACCESS_TOKEN + FIGMA_FILE_KEY in repo Secrets
+  repository_dispatch:
+    types: [figma-variables-updated]
+
+env:
+  PYTHON_VERSION: "3.11"
+
+jobs:
+  # ─────────────────────────────────────────────────────────
+  # Job 1: Pipeline Status — dry-run to verify all stages exist
+  # ─────────────────────────────────────────────────────────
+  pipeline-status:
+    name: Pipeline Status
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Run pipeline status
+        run: |
+          cd design-system/agents
+          python3 run_pipeline.py --mode status
+
+  # ─────────────────────────────────────────────────────────
+  # Job 2: Deterministic Stages — audit, token-sync, categorize
+  # ─────────────────────────────────────────────────────────
+  deterministic-stages:
+    name: Deterministic Stages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Run design audit
+        id: audit
+        run: |
+          cd design-system/agents
+          python3 run_pipeline.py --mode design-audit 2>&1 || true
+        continue-on-error: true
+
+      - name: Run token sync (pull)
+        id: token-pull
+        run: |
+          cd design-system/agents
+          python3 run_pipeline.py --mode token-pull 2>&1 || true
+        continue-on-error: true
+
+      - name: Run token push
+        id: token-push
+        run: |
+          cd design-system/agents
+          python3 run_pipeline.py --mode token-push 2>&1 || true
+        continue-on-error: true
+
+      - name: Run categorization
+        id: categorize
+        run: |
+          cd design-system/agents
+          python3 run_pipeline.py --mode categorize 2>&1
+
+      - name: Summary
+        run: |
+          echo "### Deterministic Stages Summary" >> $GITHUB_STEP_SUMMARY
+          echo "| Stage | Status |" >> $GITHUB_STEP_SUMMARY
+          echo "|-------|--------|" >> $GITHUB_STEP_SUMMARY
+          echo "| Design Audit | ${{ steps.audit.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Token Pull | ${{ steps.token-pull.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Token Push | ${{ steps.token-push.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Categorization | ${{ steps.categorize.outcome }} |" >> $GITHUB_STEP_SUMMARY
+
+  # ─────────────────────────────────────────────────────────
+  # Job 3: Generative Generation — LLM-powered widget generation
+  # ─────────────────────────────────────────────────────────
+  generative-generation:
+    name: Generative Generation
+    runs-on: ubuntu-latest
+    # Only run on main/develop pushes or manual dispatch
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Configure GitHub token for Models
+        run: |
+          # GitHub Models inference requires GH_TOKEN with models scope
+          echo "GITHUB_TOKEN=${{ secrets.GITHUB_TOKEN }}" >> $GITHUB_ENV
+
+      - name: Run generative generation
+        id: generate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd design-system/agents
+          COMPONENT="${{ github.event.inputs.component || 'rating_stars' }}"
+          echo "Generating component: $COMPONENT"
+          python3 run_pipeline.py \
+            --mode generate \
+            --component "$COMPONENT" \
+            --provider github 2>&1
+        continue-on-error: true
+
+      - name: Validate generated widget
+        id: validate
+        if: steps.generate.outcome == 'success'
+        run: |
+          COMPONENT="${{ github.event.inputs.component || 'rating_stars' }}"
+          OUTPUT="GenerativeAgent/outputs/app_${COMPONENT}.dart"
+          if [ -f "$OUTPUT" ]; then
+            echo "✅ Generated file exists: $OUTPUT"
+            echo "File size: $(wc -c < "$OUTPUT") bytes"
+            echo "Lines: $(wc -l < "$OUTPUT")"
+            # Check for GEN_MARKER
+            if grep -q "GEN_MARKER" "$OUTPUT"; then
+              echo "✅ Contains GEN_MARKER"
+            else
+              echo "❌ Missing GEN_MARKER"
+              exit 1
+            fi
+            # Check for AppColors usage
+            if grep -q "AppColors" "$OUTPUT"; then
+              echo "✅ Uses AppColors"
+            else
+              echo "❌ Missing AppColors usage"
+              exit 1
+            fi
+            # Check for AppSpacing usage
+            if grep -q "AppSpacing" "$OUTPUT"; then
+              echo "✅ Uses AppSpacing"
+            else
+              echo "❌ Missing AppSpacing usage"
+              exit 1
+            fi
+            # Check no hardcoded hex colors
+            if grep -Eq "0xFF[A-F0-9]{6}|#[A-F0-9]{6}" "$OUTPUT" 2>/dev/null; then
+              echo "⚠️  Warning: potential hardcoded hex colors found"
+            else
+              echo "✅ No hardcoded hex colors"
+            fi
+          else
+            echo "❌ Generated file NOT found: $OUTPUT"
+            ls -la GenerativeAgent/outputs/ || true
+            exit 1
+          fi
+
+      - name: Upload generated widget
+        if: steps.validate.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-widget-${{ github.event.inputs.component || 'rating_stars' }}
+          path: design-system/agents/GenerativeAgent/outputs/
+          retention-days: 7
+
+      - name: Summary
+        run: |
+          echo "### Generative Generation Summary" >> $GITHUB_STEP_SUMMARY
+          echo "| Step | Status |" >> $GITHUB_STEP_SUMMARY
+          echo "|------|--------|" >> $GITHUB_STEP_SUMMARY
+          echo "| Generate | ${{ steps.generate.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Validate | ${{ steps.validate.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          COMPONENT="${{ github.event.inputs.component || 'rating_stars' }}"
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "Generated: `app_${COMPONENT}.dart`" >> $GITHUB_STEP_SUMMARY
+
+  # ─────────────────────────────────────────────────────────
+  # Job 4: Flutter Analyze — validate generated code compiles
+  # ─────────────────────────────────────────────────────────
+  flutter-analyze-generated:
+    name: Flutter Analyze (Generated)
+    runs-on: ubuntu-latest
+    needs: [generative-generation]
+    if: always() && needs.generative-generation.outputs.validation-outcome == 'success'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.24.0"
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: "3.5.0"
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Analyze core_design_system
+        run: |
+          flutter analyze src/packages/core_design_system/lib/gen/
+
+  # ─────────────────────────────────────────────────────────────────────────
+  # Job 5: Figma Variables → tokens.json (triggered by Figma webhook)
+  # ─────────────────────────────────────────────────────────────────────────
+  # Triggered by: Figma webhook → repository_dispatch → figma-variables-updated
+  # Requires secrets: FIGMA_ACCESS_TOKEN, FIGMA_FILE_KEY
+  figma-variable-sync:
+    name: Figma Variable Sync
+    runs-on: ubuntu-latest
+    # Only trigger on repository_dispatch (Figma webhook)
+    if: github.event_name == 'repository_dispatch' && github.event.type == 'figma-variables-updated'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: design-system/tokens/package-lock.json
+
+      - name: Install dependencies
+        run: |
+          cd design-system/tokens
+          npm install --silent 2>&1 | tail -3
+
+      - name: Diff Figma Variables (preview)
+        id: diff
+        env:
+          FIGMA_ACCESS_TOKEN: ${{ secrets.FIGMA_ACCESS_TOKEN }}
+          FIGMA_FILE_KEY: ${{ secrets.FIGMA_FILE_KEY }}
+        run: |
+          cd design-system/tokens
+          node src/figma-variables-sync.js diff
+
+      - name: Pull Figma Variables → tokens.json
+        if: steps.diff.outcome == 'success'
+        env:
+          FIGMA_ACCESS_TOKEN: ${{ secrets.FIGMA_ACCESS_TOKEN }}
+          FIGMA_FILE_KEY: ${{ secrets.FIGMA_FILE_KEY }}
+        run: |
+          cd design-system/tokens
+          node src/figma-variables-sync.js pull
+
+      - name: Build tokens → Flutter
+        if: steps.diff.outcome == 'success'
+        run: |
+          cd design-system/tokens
+          node build-tokens.js flutter
+
+      - name: Commit updated tokens
+        if: steps.diff.outcome == 'success'
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add design-system/tokens/tokens.json
+          git add src/packages/core_design_system/lib/gen/
+          git diff --staged --quiet || git commit -m "chore(tokens): sync from Figma Variables [skip ci]"
+          git push

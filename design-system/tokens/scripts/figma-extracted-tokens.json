@@ -1,0 +1,2124 @@
+{
+  "extractedAt": "2026-05-04T13:01:02.874Z",
+  "source": "figma-raw-export (160 component JSONs)",
+  "summary": {
+    "totalColorValues": 826,
+    "totalSpacingValues": 88,
+    "totalRadiusValues": 39,
+    "totalShadowPatterns": 45,
+    "totalFontSizes": 0,
+    "classifiedColors": 55,
+    "unclassifiedColors": 771
+  },
+  "colors": {
+    "classified": [
+      {
+        "hex": "#9747FF",
+        "count": 110,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json",
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Đính kèm.json",
+          "Đánh Giá Sản Phẩm.json",
+          "ticker-cute.json",
+          "mobile wallet.json",
+          "bank logo.json",
+          "_ Icon component.json",
+          "Xu Hướng BG.json",
+          "Xem thêm.json",
+          "Xác nhận.json",
+          "Vô Hiệu.json",
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Viết thêm ký tự.json",
+          "Ưu Đãi & Mã giảm giá.json",
+          "Top Tích Lũy.json",
+          "Top Icon.json",
+          "Tips.json",
+          "Time and Date.json",
+          "Tiết Kiệm.json",
+          "Thu Thập.json",
+          "Thông Tin Bổ ích Size 172.json",
+          "Text Menu.json",
+          "Text & Icon.json",
+          "Tặng Kèm.json",
+          "Tang.json",
+          "Tab Section.json",
+          "Sử dụng tiền tích lũy.json",
+          "Size.json",
+          "Size Chart.json",
+          "Siêu Tốc.json",
+          "Sieu Thi.json",
+          "Separated Line.json",
+          "Section 375.json",
+          "Search Bar.json",
+          "Rating.json",
+          "Quantity.json",
+          "Q&A Bar.json",
+          "Profile Icon.json",
+          "Product and Label Cart Tã Sữa.json",
+          "Product Mua Kèm Deal.json",
+          "Product Detail Information.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Product 128.json",
+          "Product 124.json",
+          "Price Filter.json",
+          "Phương Thức Thanh Toán.json",
+          "Oder listing.json",
+          "Noti.json",
+          "Noti Image.json",
+          "Noti Content.json",
+          "Name and Price.json",
+          "Menu Text.json",
+          "Logo Filter Tròn.json",
+          "Loại Sữa.json",
+          "Live đang diễn ra.json",
+          "Live Stream Sắp Diễn Ra.json",
+          "Lấy Mã.json",
+          "Image Review.json",
+          "Icon Thanh Toán.json",
+          "Icon Step Mua Hàng.json",
+          "Icon Pink Section.json",
+          "Icon Nổi Bật.json",
+          "Icon Hạng Thành Viên.json",
+          "Icon Giao Hàng.json",
+          "Icon Free.json",
+          "Icon Back.json",
+          "Icon And Noti.json",
+          "Icon 5.0.json",
+          "Icon 16x16.json",
+          "Home icon 5.0.json",
+          "Home Indicator.json",
+          "Hình Thức Giao Hàng.json",
+          "Header Profile.json",
+          "Gift - Small.json",
+          "Giảm Giá Quà Tặng.json",
+          "Freeship.json",
+          "Frame 36027.json",
+          "Form.json",
+          "Form Đánh Giá.json",
+          "Footer.json",
+          "Follow Button.json",
+          "Flash sale bar.json",
+          "Filter.json",
+          "Filter Button.json",
+          "Filter 5.0.json",
+          "Dành tặng bạn - Voucher.json",
+          "Dành cho VIP.json",
+          "Dành Riêng Cho Bạn.json",
+          "Dash.json",
+          "Count.json",
+          "Content.json",
+          "Component 2.json",
+          "Component 1.json",
+          "Comment Form.json",
+          "Chọn kỳ hạn.json",
+          "Chat icon 5.0.json",
+          "CTA.json",
+          "CTA Button.json",
+          "Button Chọn Quà.json",
+          "Brand icon.json",
+          "Brand Menu Icon.json",
+          "Brand Logo.json",
+          "Bag Icon 5.0.json",
+          "Ba Mẹ đã xem hết sản phẩm rồi.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.brand.secondary",
+        "name": "Purple"
+      },
+      {
+        "hex": "#202020",
+        "count": 236,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json",
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Địa chỉ.json",
+          "Đánh Giá Sản Phẩm.json",
+          "Xác nhận.json",
+          "Video Product.json",
+          "Ưu Đãi & Tiền Tích Lũy.json",
+          "Ưu Đãi & Mã giảm giá.json",
+          "Trả Lời.json",
+          "Top Tích Lũy.json",
+          "Thông Tin Bổ ích Size 172.json",
+          "Text & Icon.json",
+          "Tặng Kèm.json",
+          "Sử dụng tiền tích lũy.json",
+          "Size.json",
+          "Size Chart.json",
+          "Search Result.json",
+          "Search Bar.json",
+          "Q&A Bar.json",
+          "Product Đánh Giá.json",
+          "Product Mua Kèm Deal.json",
+          "Product Listing.json",
+          "Product Giá Sốc.json",
+          "Product Detail Information.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Product 128.json",
+          "Phương Thức Thanh Toán.json",
+          "Oder listing.json",
+          "Noti Content.json",
+          "Name and Price.json",
+          "Loại Sữa.json",
+          "Listing Product.json",
+          "Image Review.json",
+          "Icon Pink Section.json",
+          "Hình Thức Giao Hàng.json",
+          "Gói quà + Lấy hóa đơn.json",
+          "Giỏ hàng - Map Address Info.json",
+          "Giá sốc.json",
+          "Frame 34534.json",
+          "Form.json",
+          "Form Đánh Giá.json",
+          "Footer.json",
+          "Dành cho VIP.json",
+          "Comment.json",
+          "Combo.json",
+          "Chọn kỳ hạn.json",
+          "Chọn giảm giá hoặc quà.json",
+          "Chi Tiết Thanh Toán.json",
+          "Các ngành hàng.json",
+          "Brand Info.json",
+          "Bình Luận.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.text.primary",
+        "name": "Text Primary"
+      },
+      {
+        "hex": "#FFFFFF",
+        "count": 1453,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json",
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Địa chỉ.json",
+          "Đính kèm.json",
+          "Đánh Giá Sản Phẩm.json",
+          "ticker-cute.json",
+          "mobile wallet.json",
+          "iPhone 375x812_Light_Default.json",
+          "bank logo.json",
+          "_ Icon component.json",
+          "Xu.json",
+          "Xu Hướng BG.json",
+          "Xác nhận.json",
+          "Vô Hiệu.json",
+          "Voucher.json",
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Video Product.json",
+          "Ưu Đãi & Tiền Tích Lũy.json",
+          "Ưu Đãi & Mã giảm giá.json",
+          "Uu Đãi Từ Thương hiệu.json",
+          "Uu dai Nhan Hang.json",
+          "Top Tích Lũy.json",
+          "Top Icon.json",
+          "Tìm Gần Đây.json",
+          "Tittle.json",
+          "Tips.json",
+          "Tiết Kiệm.json",
+          "Thu Thập.json",
+          "Thời Gian Giao.json",
+          "Thông Tin Bổ ích.json",
+          "Thông Tin Bổ ích Size 172.json",
+          "Text & Icon.json",
+          "Tặng Kèm.json",
+          "Tang.json",
+          "Tab Section.json",
+          "Size Chart.json",
+          "Siêu Tốc.json",
+          "Sieu Thi.json",
+          "Separated Line.json",
+          "Search Bar.json",
+          "Săn Quà Tã Sữa.json",
+          "Right Menu.json",
+          "Rating.json",
+          "Quantity.json",
+          "Q&A Bar.json",
+          "Product Đánh Giá.json",
+          "Product and Label Cart Tã Sữa.json",
+          "Product Mua Kèm Deal.json",
+          "Product Listing.json",
+          "Product Giá Sốc.json",
+          "Product Detail Information.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Product 128.json",
+          "Product 124.json",
+          "Phương Thức Thanh Toán.json",
+          "Phiếu Quà Tặng.json",
+          "PINK375.json",
+          "Orderlisting.json",
+          "Only Cart.json",
+          "Oder listing.json",
+          "Noti.json",
+          "Noti Image.json",
+          "Noti Content.json",
+          "Menu.json",
+          "Menu Text.json",
+          "Main Banner.json",
+          "Logo Filter Tròn.json",
+          "Logo CC.json",
+          "Loại Sữa.json",
+          "Livestream Khuyến Mãi.json",
+          "Live đang diễn ra.json",
+          "Live Stream Sắp Diễn Ra.json",
+          "Listing Product.json",
+          "Lấy Mã.json",
+          "Image Review.json",
+          "Icon Thanh Toán.json",
+          "Icon Step Mua Hàng.json",
+          "Icon Pink Section.json",
+          "Icon Nổi Bật.json",
+          "Icon Hạng Thành Viên.json",
+          "Icon Giao Hàng.json",
+          "Icon Free.json",
+          "Icon Back.json",
+          "Icon And Noti.json",
+          "Icon 5.0.json",
+          "Icon 16x16.json",
+          "Hỏi Đáp.json",
+          "Home Indicator.json",
+          "Hình Thức Giao Hàng.json",
+          "Header.json",
+          "Header Profile.json",
+          "Gói quà + Lấy hóa đơn.json",
+          "Giỏ hàng - Map Address Info.json",
+          "Gift - Small.json",
+          "Giảm Giá Quà Tặng.json",
+          "Giá sốc.json",
+          "Freeship.json",
+          "Frame 40413.json",
+          "Frame 36027.json",
+          "Form.json",
+          "Footer.json",
+          "Follow Button.json",
+          "Flash sale bar.json",
+          "Filter.json",
+          "Filter Button.json",
+          "Dành tặng bạn - Voucher.json",
+          "Dành cho VIP.json",
+          "Dành Riêng Cho Bạn.json",
+          "Dash.json",
+          "Count.json",
+          "Content.json",
+          "Component 2_Variant18.json",
+          "Component 2_Variant17.json",
+          "Component 2.json",
+          "Component 1.json",
+          "Comment.json",
+          "Comment Form.json",
+          "Combo.json",
+          "Chọn kỳ hạn.json",
+          "Chọn giảm giá hoặc quà.json",
+          "Chọn Size.json",
+          "Chi Tiết Thanh Toán.json",
+          "CTA.json",
+          "CTA Button.json",
+          "Button Chọn Quà.json",
+          "Brand Video.json",
+          "Brand Logo.json",
+          "Brand Info.json",
+          "Bình Luận.json",
+          "Ban Chay Section.json",
+          "Ba Mẹ đã xem hết sản phẩm rồi.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.surface.inverse",
+        "name": "Surface Inverse / White"
+      },
+      {
+        "hex": "#FA0101",
+        "count": 7,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json",
+          "Địa điểm.json",
+          "Section 375.json",
+          "Form.json",
+          "Footer.json"
+        ],
+        "semantic": "color.feedback.error",
+        "name": "Error Red Alt"
+      },
+      {
+        "hex": "#B7B7B7",
+        "count": 26,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Đính kèm.json",
+          "Product Cart & Checkout.json",
+          "Icon Free.json",
+          "Footer.json",
+          "CTA.json",
+          "CTA Button.json",
+          "Button Chọn Quà.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #B7B7B7"
+      },
+      {
+        "hex": "#F2F2F2",
+        "count": 109,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Đánh Giá Sản Phẩm.json",
+          "_ Icon component.json",
+          "Xem thêm.json",
+          "Ưu Đãi & Tiền Tích Lũy.json",
+          "Tiết Kiệm.json",
+          "Text & Icon.json",
+          "Tặng Kèm.json",
+          "Sử dụng tiền tích lũy.json",
+          "Separated Line.json",
+          "Q&A Bar.json",
+          "Product Đánh Giá.json",
+          "Product and Label Cart Tã Sữa.json",
+          "Product Mua Kèm Deal.json",
+          "Product Giá Sốc.json",
+          "Product Detail Information.json",
+          "Product Cart & Checkout.json",
+          "Product 128.json",
+          "Product 124.json",
+          "Only Cart.json",
+          "Oder listing.json",
+          "Noti Content.json",
+          "Listing Product.json",
+          "Hình Thức Giao Hàng.json",
+          "Gói quà + Lấy hóa đơn.json",
+          "Gift - Small.json",
+          "Form.json",
+          "Form Đánh Giá.json",
+          "Footer.json",
+          "Comment.json",
+          "Combo.json",
+          "Chọn giảm giá hoặc quà.json",
+          "Chọn Size.json"
+        ],
+        "semantic": "color.surface.raised",
+        "name": "Surface Raised"
+      },
+      {
+        "hex": "#67686C",
+        "count": 111,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Địa chỉ.json",
+          "Viết thêm ký tự.json",
+          "Video Product.json",
+          "Trả Lời.json",
+          "Tìm Gần Đây.json",
+          "Tittle.json",
+          "Tiết Kiệm.json",
+          "Thời Gian Giao.json",
+          "Text Menu.json",
+          "Text & Icon.json",
+          "Section 375.json",
+          "Search Bar.json",
+          "Rating.json",
+          "Q&A Bar.json",
+          "Product Đánh Giá.json",
+          "Phương Thức Thanh Toán.json",
+          "Noti Content.json",
+          "Logo Filter Tròn.json",
+          "Live đang diễn ra.json",
+          "Icon And Noti.json",
+          "Icon 5.0.json",
+          "Home icon 5.0.json",
+          "Hình Thức Giao Hàng.json",
+          "Giỏ hàng - Map Address Info.json",
+          "Freeship.json",
+          "Frame 36027.json",
+          "Form.json",
+          "Form Đánh Giá.json",
+          "Footer.json",
+          "Filter.json",
+          "Filter 5.0.json",
+          "Dành Riêng Cho Bạn.json",
+          "Component 2.json",
+          "Comment.json",
+          "Chọn kỳ hạn.json",
+          "Chi Tiết Thanh Toán.json",
+          "Chat icon 5.0.json",
+          "Brand Logo.json",
+          "Brand Info.json",
+          "Bình Luận.json",
+          "Bag Icon 5.0.json"
+        ],
+        "semantic": "color.text.muted",
+        "name": "Text Muted"
+      },
+      {
+        "hex": "#FF379B",
+        "count": 82,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Đính kèm.json",
+          "Tiết Kiệm.json",
+          "Text Menu.json",
+          "Text & Icon.json",
+          "Tab Section.json",
+          "Sử dụng tiền tích lũy.json",
+          "Size.json",
+          "Sieu Thi.json",
+          "Rating.json",
+          "Product Listing.json",
+          "Price Filter.json",
+          "Loại Sữa.json",
+          "Hỏi Đáp.json",
+          "Home icon 5.0.json",
+          "Hình Thức Giao Hàng.json",
+          "Header Profile.json",
+          "Giảm Giá Quà Tặng.json",
+          "Giá sốc.json",
+          "Freeship.json",
+          "Frame 36027.json",
+          "Filter.json",
+          "Filter Button.json",
+          "Filter 5.0.json",
+          "Component 1.json",
+          "Chọn Size.json",
+          "Chat icon 5.0.json",
+          "Brand icon.json",
+          "Brand Logo.json",
+          "Ban Chay Section.json",
+          "Bag Icon 5.0.json"
+        ],
+        "semantic": "color.brand.accent",
+        "name": "Accent Pink"
+      },
+      {
+        "hex": "#F8F8F8",
+        "count": 13,
+        "sources": [
+          "Địa chỉ.json",
+          "Rating.json",
+          "Price Filter.json",
+          "Các ngành hàng.json"
+        ],
+        "semantic": "color.surface.subtle",
+        "name": "Surface Subtle"
+      },
+      {
+        "hex": "#CCCCCC",
+        "count": 8,
+        "sources": [
+          "Địa chỉ.json",
+          "Product Cart & Checkout.json",
+          "Footer.json",
+          "Comment.json",
+          "Chọn kỳ hạn.json"
+        ],
+        "semantic": "color.border.medium",
+        "name": "Border Medium"
+      },
+      {
+        "hex": "#F21E78",
+        "count": 97,
+        "sources": [
+          "Đính kèm.json",
+          "Đánh Giá Sản Phẩm.json",
+          "Xếp Hạng Thành Viên.json",
+          "Voucher.json",
+          "Ưu Đãi & Mã giảm giá.json",
+          "Uu Đãi Từ Thương hiệu.json",
+          "Text Menu.json",
+          "Tặng Kèm.json",
+          "Tang.json",
+          "Product Giá Sốc.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Product 124.json",
+          "PINK375.json",
+          "Oder listing.json",
+          "Name and Price.json",
+          "Icon Thanh Toán.json",
+          "Icon And Noti.json",
+          "Hình Thức Giao Hàng.json",
+          "Gift - Small.json",
+          "Footer.json",
+          "Dành tặng bạn - Voucher.json",
+          "Dash.json",
+          "Count.json",
+          "Comment Form.json",
+          "Chọn kỳ hạn.json",
+          "CTA.json",
+          "CTA Button.json",
+          "Button Chọn Quà.json",
+          "Brand icon.json",
+          "Brand Menu Icon.json",
+          "Base Icon.json",
+          "Ban Chay Section.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.brand.primary",
+        "name": "Concung Pink"
+      },
+      {
+        "hex": "#EEEEEE",
+        "count": 10,
+        "sources": [
+          "Đính kèm.json",
+          "Voucher Size 355.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #EEEEEE"
+      },
+      {
+        "hex": "#636363",
+        "count": 78,
+        "sources": [
+          "Đính kèm.json",
+          "Xem thêm.json",
+          "Xác nhận.json",
+          "Vô Hiệu.json",
+          "Ưu Đãi & Tiền Tích Lũy.json",
+          "Ưu Đãi & Mã giảm giá.json",
+          "Top Tích Lũy.json",
+          "Tặng Kèm.json",
+          "Sieu Thi.json",
+          "Product Mua Kèm Deal.json",
+          "Product Listing.json",
+          "Product Giá Sốc.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Price Filter.json",
+          "Oder listing.json",
+          "Name and Price.json",
+          "Footer.json",
+          "Filter Button.json",
+          "Component 1.json",
+          "Comment.json",
+          "Brand icon.json",
+          "Brand Menu Icon.json",
+          "Ba Mẹ đã xem hết sản phẩm rồi.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.text.tertiary",
+        "name": "Text Tertiary"
+      },
+      {
+        "hex": "#EE0033",
+        "count": 38,
+        "sources": [
+          "mobile wallet.json"
+        ],
+        "semantic": "color.feedback.error",
+        "name": "Error Red"
+      },
+      {
+        "hex": "#25A8E0",
+        "count": 45,
+        "sources": [
+          "mobile wallet.json"
+        ],
+        "semantic": "color.feedback.info",
+        "name": "Info Cyan"
+      },
+      {
+        "hex": "#F26922",
+        "count": 76,
+        "sources": [
+          "mobile wallet.json"
+        ],
+        "semantic": "color.brand.secondaryWarm",
+        "name": "Warm Orange"
+      },
+      {
+        "hex": "#000000",
+        "count": 336,
+        "sources": [
+          "iPhone 375x812_Light_Default.json",
+          "bank logo.json",
+          "Video Product.json",
+          "Thời Gian Giao.json",
+          "Tặng Kèm.json",
+          "Product Đánh Giá.json",
+          "Product Listing.json",
+          "Product Cart & Checkout.json",
+          "Icon Step Mua Hàng.json",
+          "Home Indicator.json",
+          "Component 2_Variant17.json",
+          "Component 2.json"
+        ],
+        "semantic": "color.text.inverse",
+        "name": "Text Inverse / Black"
+      },
+      {
+        "hex": "#3763AE",
+        "count": 67,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.gradient.mid",
+        "name": "Gradient Mid Blue"
+      },
+      {
+        "hex": "#1E417C",
+        "count": 71,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.gradient.end",
+        "name": "Gradient End Navy"
+      },
+      {
+        "hex": "#008C44",
+        "count": 48,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.feedback.success",
+        "name": "Success Deep Green"
+      },
+      {
+        "hex": "#06519F",
+        "count": 38,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.feedback.infoDark",
+        "name": "Info Navy"
+      },
+      {
+        "hex": "#231F20",
+        "count": 97,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.text.dark",
+        "name": "Dark Text"
+      },
+      {
+        "hex": "#004B88",
+        "count": 76,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.gradient.start",
+        "name": "Gradient Start Blue"
+      },
+      {
+        "hex": "#0A70B8",
+        "count": 42,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.feedback.infoDark",
+        "name": "Info Deep Blue"
+      },
+      {
+        "hex": "#464646",
+        "count": 60,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.text.darkSecondary",
+        "name": "Dark Secondary Text"
+      },
+      {
+        "hex": "#2E5795",
+        "count": 61,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.gradient.mid2",
+        "name": "Gradient Mid2 Blue"
+      },
+      {
+        "hex": "#BB8D0B",
+        "count": 65,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.feedback.warning",
+        "name": "Warning Gold"
+      },
+      {
+        "hex": "#616264",
+        "count": 60,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.text.darkMuted",
+        "name": "Dark Muted Text"
+      },
+      {
+        "hex": "#626366",
+        "count": 102,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.text.darkTertiary",
+        "name": "Dark Tertiary"
+      },
+      {
+        "hex": "#0079C0",
+        "count": 40,
+        "sources": [
+          "bank logo.json"
+        ],
+        "semantic": "color.brand.primaryBlue",
+        "name": "Primary Blue"
+      },
+      {
+        "hex": "#404040",
+        "count": 42,
+        "sources": [
+          "Voucher.json",
+          "Uu Đãi Từ Thương hiệu.json",
+          "Uu dai Nhan Hang.json",
+          "Tiết Kiệm.json",
+          "Size Chart.json",
+          "Phiếu Quà Tặng.json",
+          "Menu.json",
+          "Listing Product.json",
+          "Header Profile.json",
+          "Giá sốc.json",
+          "Footer.json",
+          "Chọn giảm giá hoặc quà.json",
+          "Chọn Size.json"
+        ],
+        "semantic": "color.text.secondary",
+        "name": "Text Secondary Dark"
+      },
+      {
+        "hex": "#FFF5FA",
+        "count": 10,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Size Chart.json",
+          "Hình Thức Giao Hàng.json",
+          "Dành tặng bạn - Voucher.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #FFF5FA"
+      },
+      {
+        "hex": "#D9D9D9",
+        "count": 172,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Thời Gian Giao.json",
+          "Tang.json",
+          "Orderlisting.json",
+          "Noti Image.json",
+          "Live Stream Sắp Diễn Ra.json",
+          "Icon Step Mua Hàng.json",
+          "Icon Hạng Thành Viên.json",
+          "Icon 5.0.json",
+          "Dành tặng bạn - Voucher.json",
+          "Component 2.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.border.default",
+        "name": "Border Default"
+      },
+      {
+        "hex": "#FFE9FD",
+        "count": 51,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Dành tặng bạn - Voucher.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #FFE9FD"
+      },
+      {
+        "hex": "#DC0049",
+        "count": 6,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json",
+          "Dành tặng bạn - Voucher.json"
+        ],
+        "semantic": "color.feedback.error",
+        "name": "Error Deep Pink"
+      },
+      {
+        "hex": "#AE0258",
+        "count": 16,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #AE0258"
+      },
+      {
+        "hex": "#979797",
+        "count": 10,
+        "sources": [
+          "Voucher Size 355.json",
+          "Text Menu.json",
+          "Flash sale bar.json",
+          "Dash.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #979797"
+      },
+      {
+        "hex": "#D1F4FF",
+        "count": 50,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #D1F4FF"
+      },
+      {
+        "hex": "#00A59B",
+        "count": 14,
+        "sources": [
+          "Voucher Size 355.json",
+          "Voucher Size 234.json",
+          "Voucher Giảm Giá.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #00A59B"
+      },
+      {
+        "hex": "#63D08C",
+        "count": 60,
+        "sources": [
+          "Thời Gian Giao.json"
+        ],
+        "semantic": "color.feedback.success",
+        "name": "Success Green"
+      },
+      {
+        "hex": "#10AAFF",
+        "count": 10,
+        "sources": [
+          "Tặng Kèm.json",
+          "Product Chọn Mua.json",
+          "Product Cart & Checkout.json",
+          "Oder listing.json",
+          "Icon Free.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #10AAFF"
+      },
+      {
+        "hex": "#FF50C8",
+        "count": 15,
+        "sources": [
+          "Siêu Tốc.json",
+          "Icon Giao Hàng.json",
+          "Icon 16x16.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #FF50C8"
+      },
+      {
+        "hex": "#F5F7FD",
+        "count": 8,
+        "sources": [
+          "Sieu Thi.json",
+          "Product Listing.json",
+          "Live đang diễn ra.json",
+          "Live Stream Sắp Diễn Ra.json",
+          "Frame 40413.json"
+        ],
+        "semantic": "color.surface.default",
+        "name": "Surface Default"
+      },
+      {
+        "hex": "#F4F4F4",
+        "count": 13,
+        "sources": [
+          "Rating.json",
+          "Price Filter.json",
+          "Follow Button.json",
+          "Các ngành hàng.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #F4F4F4"
+      },
+      {
+        "hex": "#FF6400",
+        "count": 27,
+        "sources": [
+          "Quantity.json",
+          "Menu.json",
+          "Logo Filter Tròn.json",
+          "Livestream Khuyến Mãi.json",
+          "Icon Pink Section.json",
+          "Icon 5.0.json"
+        ],
+        "semantic": "color.brand.custom",
+        "name": "Brand Color #FF6400"
+      },
+      {
+        "hex": "#E1E1E1",
+        "count": 23,
+        "sources": [
+          "Product 124.json",
+          "PINK375.json",
+          "Gift - Small.json",
+          "Count.json",
+          "172.5 Product.json"
+        ],
+        "semantic": "color.border.light",
+        "name": "Border Light"
+      },
+      {
+        "hex": "#A8A7A3",
+        "count": 2,
+        "sources": [
+          "Gói quà + Lấy hóa đơn.json"
+        ],
+        "semantic": "color.neutral.400",
+        "name": "Neutral 400"
+      },
+      {
+        "hex": "#FF9E40",
+        "count": 1,
+        "sources": [
+          "Giảm Giá Quà Tặng.json"
+        ],
+        "semantic": "color.feedback.warning",
+        "name": "Warning Light Orange"
+      },
+      {
+        "hex": "#FF7800",
+        "count": 4,
+        "sources": [
+          "Footer.json"
+        ],
+        "semantic": "color.feedback.warning",
+        "name": "Warning Orange"
+      },
+      {
+        "hex": "#FF810A",
+        "count": 2,
+        "sources": [
+          "Footer.json",
+          "CTA.json"
+        ],
+        "semantic": "color.brand.cta",
+        "name": "CTA Orange"
+      },
+      {
+        "hex": "#9C9C9C",
+        "count": 12,
+        "sources": [
+          "Filter.json"
+        ],
+        "semantic": "color.text.placeholder",
+        "name": "Text Placeholder"
+      },
+      {
+        "hex": "#FF5624",
+        "count": 1,
+        "sources": [
+          "Component 2_Variant18.json"
+        ],
+        "semantic": "color.feedback.error",
+        "name": "Error Orange Red"
+      },
+      {
+        "hex": "#5BB0FF",
+        "count": 4,
+        "sources": [
+          "Component 2_Variant17.json"
+        ],
+        "semantic": "color.feedback.info",
+        "name": "Info Blue"
+      },
+      {
+        "hex": "#009BFF",
+        "count": 1,
+        "sources": [
+          "Combo.json"
+        ],
+        "semantic": "color.feedback.info",
+        "name": "Info Sky Blue"
+      },
+      {
+        "hex": "#FFE500",
+        "count": 2,
+        "sources": [
+          "172.5 Product.json"
+        ],
+        "semantic": "color.brand.warning",
+        "name": "Warning Yellow"
+      }
+    ],
+    "unclassified": [
+      {
+        "hex": "#14B45A",
+        "count": 1,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json"
+        ]
+      },
+      {
+        "hex": "#F6F6F6",
+        "count": 1,
+        "sources": [
+          "Đơn Hàng Hoàn Tất.json"
+        ]
+      },
+      {
+        "hex": "#E5E5E5",
+        "count": 2,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json"
+        ]
+      },
+      {
+        "hex": "#E0E0E0",
+        "count": 6,
+        "sources": [
+          "Địa điểm.json",
+          "Địa điểm 375.json",
+          "Search Bar.json"
+        ]
+      },
+      {
+        "hex": "#F9FAFF",
+        "count": 2,
+        "sources": [
+          "Địa điểm.json",
+          "Section 375.json"
+        ]
+      },
+      {
+        "hex": "#FFF3F3",
+        "count": 2,
+        "sources": [
+          "Địa điểm.json",
+          "Section 375.json"
+        ]
+      },
+      {
+        "hex": "#E5E6E8",
+        "count": 1,
+        "sources": [
+          "Địa chỉ.json"
+        ]
+      },
+      {
+        "hex": "#FF6419",
+        "count": 5,
+        "sources": [
+          "Đính kèm.json",
+          "Product Cart & Checkout.json"
+        ]
+      },
+      {
+        "hex": "#EB2B00",
+        "count": 1,
+        "sources": [
+          "Đính kèm.json"
+        ]
+      },
+      {
+        "hex": "#1F4EA5",
+        "count": 3,
+        "sources": [
+          "Đính kèm.json",
+          "Phương Thức Thanh Toán.json"
+        ]
+      },
+      {
+        "hex": "#FFE9F3",
+        "count": 2,
+        "sources": [
+          "Đính kèm.json",
+          "Product Cart & Checkout.json"
+        ]
+      },
+      {
+        "hex": "#EAEAEA",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json",
+          "172.5 Product.json"
+        ]
+      },
+      {
+        "hex": "#0068FF",
+        "count": 13,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#03CA77",
+        "count": 9,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#ED2132",
+        "count": 5,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#A02C22",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#0E62AF",
+        "count": 10,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#005AAA",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#ED1C24",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#009EDB",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#00BAF2",
+        "count": 3,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#FCAF17",
+        "count": 11,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#20409A",
+        "count": 11,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#9F1D26",
+        "count": 12,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#222D45",
+        "count": 6,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#1561AC",
+        "count": 20,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#FBA81A",
+        "count": 5,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#ED1B24",
+        "count": 12,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#F78222",
+        "count": 15,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      },
+      {
+        "hex": "#EE4D2D",
+        "count": 9,
+        "sources": [
+          "mobile wallet.json"
+        ]
+      }
+    ]
+  },
+  "spacing": [
+    {
+      "value": 10,
+      "count": 693
+    },
+    {
+      "value": 6,
+      "count": 266
+    },
+    {
+      "value": 5,
+      "count": 245
+    },
+    {
+      "value": 8,
+      "count": 242
+    },
+    {
+      "value": 12,
+      "count": 196
+    },
+    {
+      "value": 4,
+      "count": 184
+    },
+    {
+      "value": 2,
+      "count": 169
+    },
+    {
+      "value": 15,
+      "count": 140
+    },
+    {
+      "value": 18,
+      "count": 107
+    },
+    {
+      "value": 1,
+      "count": 93
+    },
+    {
+      "value": 3,
+      "count": 89
+    },
+    {
+      "value": 20,
+      "count": 89
+    },
+    {
+      "value": 9,
+      "count": 68
+    },
+    {
+      "value": 14,
+      "count": 50
+    },
+    {
+      "value": 7,
+      "count": 47
+    },
+    {
+      "value": 5.5,
+      "count": 36
+    },
+    {
+      "value": 2.5,
+      "count": 28
+    },
+    {
+      "value": 0.4166666567325592,
+      "count": 28
+    },
+    {
+      "value": 24,
+      "count": 19
+    },
+    {
+      "value": 12.26635456085205,
+      "count": 18
+    },
+    {
+      "value": 98,
+      "count": 14
+    },
+    {
+      "value": 4.78636360168457,
+      "count": 14
+    },
+    {
+      "value": 8.333333015441895,
+      "count": 14
+    },
+    {
+      "value": 3.5102040767669678,
+      "count": 12
+    },
+    {
+      "value": 16,
+      "count": 11
+    },
+    {
+      "value": 17,
+      "count": 10
+    },
+    {
+      "value": 62,
+      "count": 10
+    },
+    {
+      "value": 4.5,
+      "count": 10
+    },
+    {
+      "value": 6.000992774963379,
+      "count": 10
+    },
+    {
+      "value": 2.000330924987793,
+      "count": 10
+    },
+    {
+      "value": 11,
+      "count": 8
+    },
+    {
+      "value": 4.25,
+      "count": 8
+    },
+    {
+      "value": 9.166666030883789,
+      "count": 8
+    },
+    {
+      "value": 8.77550983428955,
+      "count": 8
+    },
+    {
+      "value": 13,
+      "count": 7
+    },
+    {
+      "value": 23,
+      "count": 6
+    },
+    {
+      "value": 29.5,
+      "count": 6
+    },
+    {
+      "value": 1.5954545736312866,
+      "count": 6
+    },
+    {
+      "value": 5.922618865966797,
+      "count": 5
+    },
+    {
+      "value": 1.0001654624938965,
+      "count": 5
+    },
+    {
+      "value": 21,
+      "count": 4
+    },
+    {
+      "value": 48,
+      "count": 4
+    },
+    {
+      "value": 8.43137264251709,
+      "count": 4
+    },
+    {
+      "value": 1.8333332538604736,
+      "count": 4
+    },
+    {
+      "value": 10.500000953674316,
+      "count": 4
+    },
+    {
+      "value": 8.166666984558105,
+      "count": 4
+    },
+    {
+      "value": 30,
+      "count": 3
+    },
+    {
+      "value": 40,
+      "count": 3
+    },
+    {
+      "value": 5.813953399658203,
+      "count": 3
+    },
+    {
+      "value": 0.7977272868156433,
+      "count": 3
+    },
+    {
+      "value": 22,
+      "count": 2
+    },
+    {
+      "value": 28,
+      "count": 2
+    },
+    {
+      "value": 38,
+      "count": 2
+    },
+    {
+      "value": 45,
+      "count": 2
+    },
+    {
+      "value": 52,
+      "count": 2
+    },
+    {
+      "value": 6.545454978942871,
+      "count": 2
+    },
+    {
+      "value": 0.5,
+      "count": 2
+    },
+    {
+      "value": 4.901960372924805,
+      "count": 2
+    },
+    {
+      "value": 3.9215683937072754,
+      "count": 2
+    },
+    {
+      "value": 5.4901957511901855,
+      "count": 2
+    },
+    {
+      "value": 7.0833330154418945,
+      "count": 2
+    },
+    {
+      "value": 7.977272987365723,
+      "count": 2
+    },
+    {
+      "value": 18.75,
+      "count": 2
+    },
+    {
+      "value": 7.5,
+      "count": 2
+    },
+    {
+      "value": 1.5,
+      "count": 2
+    },
+    {
+      "value": 3.372549057006836,
+      "count": 2
+    },
+    {
+      "value": 10.117647171020508,
+      "count": 2
+    },
+    {
+      "value": 5.058823585510254,
+      "count": 2
+    },
+    {
+      "value": 0.9166666269302368,
+      "count": 2
+    },
+    {
+      "value": 11.666667938232422,
+      "count": 2
+    },
+    {
+      "value": 39,
+      "count": 1
+    },
+    {
+      "value": 43,
+      "count": 1
+    },
+    {
+      "value": 46,
+      "count": 1
+    },
+    {
+      "value": 50,
+      "count": 1
+    },
+    {
+      "value": 55,
+      "count": 1
+    },
+    {
+      "value": 84,
+      "count": 1
+    },
+    {
+      "value": 112,
+      "count": 1
+    },
+    {
+      "value": 132,
+      "count": 1
+    },
+    {
+      "value": 144,
+      "count": 1
+    },
+    {
+      "value": 146,
+      "count": 1
+    },
+    {
+      "value": 9.981303215026855,
+      "count": 1
+    },
+    {
+      "value": 7.985042095184326,
+      "count": 1
+    },
+    {
+      "value": 2.941176414489746,
+      "count": 1
+    },
+    {
+      "value": 2.196078300476074,
+      "count": 1
+    },
+    {
+      "value": 6.588234901428223,
+      "count": 1
+    },
+    {
+      "value": 3.2941174507141113,
+      "count": 1
+    },
+    {
+      "value": 0.75,
+      "count": 1
+    },
+    {
+      "value": 2.6285715103149414,
+      "count": 1
+    }
+  ],
+  "radius": [
+    {
+      "value": 1,
+      "count": 199
+    },
+    {
+      "value": 5,
+      "count": 177
+    },
+    {
+      "value": 8,
+      "count": 131
+    },
+    {
+      "value": 12,
+      "count": 81
+    },
+    {
+      "value": 10,
+      "count": 65
+    },
+    {
+      "value": 30,
+      "count": 60
+    },
+    {
+      "value": 50,
+      "count": 42
+    },
+    {
+      "value": 0.5,
+      "count": 36
+    },
+    {
+      "value": 6,
+      "count": 29
+    },
+    {
+      "value": 20,
+      "count": 29
+    },
+    {
+      "value": 100,
+      "count": 29
+    },
+    {
+      "value": 4,
+      "count": 28
+    },
+    {
+      "value": 0,
+      "count": 18
+    },
+    {
+      "value": 25,
+      "count": 14
+    },
+    {
+      "value": 2,
+      "count": 11
+    },
+    {
+      "value": 3,
+      "count": 11
+    },
+    {
+      "value": 13,
+      "count": 11
+    },
+    {
+      "value": 500,
+      "count": 10
+    },
+    {
+      "value": 2.5,
+      "count": 8
+    },
+    {
+      "value": 1.5,
+      "count": 8
+    },
+    {
+      "value": 16,
+      "count": 5
+    },
+    {
+      "value": 17,
+      "count": 5
+    },
+    {
+      "value": 4.5,
+      "count": 4
+    },
+    {
+      "value": 7,
+      "count": 2
+    },
+    {
+      "value": 28,
+      "count": 2
+    },
+    {
+      "value": 32,
+      "count": 2
+    },
+    {
+      "value": 35.5,
+      "count": 2
+    },
+    {
+      "value": 84.5,
+      "count": 2
+    },
+    {
+      "value": 19,
+      "count": 1
+    },
+    {
+      "value": 21,
+      "count": 1
+    },
+    {
+      "value": 24,
+      "count": 1
+    },
+    {
+      "value": 55,
+      "count": 1
+    },
+    {
+      "value": 57,
+      "count": 1
+    },
+    {
+      "value": 60,
+      "count": 1
+    },
+    {
+      "value": 7.5,
+      "count": 1
+    },
+    {
+      "value": 53.5,
+      "count": 1
+    },
+    {
+      "value": 33.5,
+      "count": 1
+    },
+    {
+      "value": 66.5,
+      "count": 1
+    },
+    {
+      "value": 3.5,
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "count": 40,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FF83B3"
+    },
+    {
+      "count": 12,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": null
+    },
+    {
+      "count": 10,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#9B9B9B"
+    },
+    {
+      "count": 10,
+      "radius": 4,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#000000"
+    },
+    {
+      "count": 10,
+      "radius": 6,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#000000"
+    },
+    {
+      "count": 10,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFF73F"
+    },
+    {
+      "count": 9,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#000000"
+    },
+    {
+      "count": 9,
+      "radius": 5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFFFFF"
+    },
+    {
+      "count": 6,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFFFFF"
+    },
+    {
+      "count": 6,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#9A2AF1"
+    },
+    {
+      "count": 4,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#9B9B9B"
+    },
+    {
+      "count": 4,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFC700"
+    },
+    {
+      "count": 4,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#7CED6A"
+    },
+    {
+      "count": 4,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FF9CE3"
+    },
+    {
+      "count": 4,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#C69AFF"
+    },
+    {
+      "count": 4,
+      "radius": 10,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#8AC7FF"
+    },
+    {
+      "count": 4,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#232323"
+    },
+    {
+      "count": 4,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFD1F3"
+    },
+    {
+      "count": 3,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#006F33"
+    },
+    {
+      "count": 3,
+      "radius": 5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFE9F9"
+    },
+    {
+      "count": 2,
+      "radius": 16,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": null
+    },
+    {
+      "count": 2,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#F39E1E"
+    },
+    {
+      "count": 2,
+      "radius": 4,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFAA2C"
+    },
+    {
+      "count": 2,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#1FCFAB"
+    },
+    {
+      "count": 2,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#9C46EE"
+    },
+    {
+      "count": 2,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#EDB6E1"
+    },
+    {
+      "count": 2,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#33B2FF"
+    },
+    {
+      "count": 2,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#25D8B9"
+    },
+    {
+      "count": 1,
+      "radius": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#000000"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#065E0F"
+    },
+    {
+      "count": 1,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#006F33"
+    },
+    {
+      "count": 1,
+      "radius": 4,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#F17979"
+    },
+    {
+      "count": 1,
+      "radius": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#5BE49E"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FEDBBC"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FF9D3C"
+    },
+    {
+      "count": 1,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FF9D3C"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#C1DAED"
+    },
+    {
+      "count": 1,
+      "radius": 3,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#2290CE"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#CCEAE4"
+    },
+    {
+      "count": 1,
+      "radius": 2,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#DFB6ED"
+    },
+    {
+      "count": 1,
+      "radius": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#9B9B9B"
+    },
+    {
+      "count": 1,
+      "radius": 4,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#3CACE4"
+    },
+    {
+      "count": 1,
+      "radius": 4,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFFF04"
+    },
+    {
+      "count": 1,
+      "radius": 5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#000000"
+    },
+    {
+      "count": 1,
+      "radius": 5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "color": "#FFD1F3"
+    }
+  ],
+  "fontSizes": []
+}

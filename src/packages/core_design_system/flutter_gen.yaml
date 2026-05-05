@@ -1,0 +1,32 @@
+# FlutterGen configuration for design_system package
+# This will generate type-safe asset references
+
+# Output directory for generated files
+output: lib/gen/
+
+# Line length for formatting
+line_length: 80
+
+# Integrations - enable support for different asset types
+integrations:
+  flutter_svg: true
+  lottie: true
+
+# Assets configuration
+assets:
+  enabled: true
+  package_parameter_enabled: true
+  style: dot-delimiter  # Use dot notation (Assets.images.logo)
+  outputs:
+    class_name: Assets
+    package_parameter_enabled: true
+
+# Fonts configuration
+fonts:
+  enabled: true
+  outputs:
+    class_name: FontFamily
+
+# Colors configuration (disabled for now)
+colors:
+  enabled: false

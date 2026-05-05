@@ -1,0 +1,31 @@
+name: core_configuration
+description: Configuration management for environment variables, flavors, and remote config
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core dependencies
+  core:
+    path: ../core
+  core_domain:
+    path: ../core_domain
+  
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_remote_config: ^6.0.4
+  
+  # Utilities
+  equatable: ^2.0.5
+  meta: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mocktail: ^1.0.0

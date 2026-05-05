@@ -1,0 +1,47 @@
+{
+  "project": "CCI.AI Flutter Design System",
+  "primary_color": "#F21E78",
+  "secondary_color": "#9747FF",
+  "tokens": {
+    "colors": {
+      "primary": "#F21E78",
+      "primaryLight": "#FF379B",
+      "primaryDark": "#FF218C",
+      "secondary": "#9747FF",
+      "secondaryLight": "#AD85FF",
+      "secondaryDark": "#7B2FFF",
+      "surface": "#F5F7FD",
+      "surfaceDark": "#1A1A1A",
+      "textPrimary": "#1A1A1A",
+      "textSecondary": "#6B6B6B",
+      "textMuted": "#9E9E9E",
+      "textOnPrimary": "#FFFFFF",
+      "success": "#52C41A",
+      "warning": "#FAAD14",
+      "error": "#FF4D4F",
+      "info": "#1890FF"
+    },
+    "spacing": {
+      "xxs": 2,
+      "xs": 4,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 20,
+      "xxl": 24,
+      "xxxl": 32,
+      "jumbo": 48
+    }
+  },
+  "typography": {
+    "fontFamily": "BeVietnamPro",
+    "sizes": {
+      "xs": 12,
+      "sm": 14,
+      "md": 16,
+      "lg": 18,
+      "xl": 20,
+      "xxl": 24
+    }
+  }
+}

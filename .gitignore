@@ -1,0 +1,219 @@
+# ==============================================================================
+# Miscellaneous
+# ==============================================================================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# ==============================================================================
+# IDEs and Editors
+# ==============================================================================
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+# Uncomment if you want to ignore VS Code settings
+#.vscode/
+
+# Android Studio
+*.jks
+*.keystore
+*.hprof
+key.properties
+
+# ==============================================================================
+# Flutter/Dart/Pub Related
+# ==============================================================================
+# Packages
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.pub-preload-cache/
+build/
+
+# Flutter plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter_tool_state
+**/generated_plugin_registrant.dart
+
+# Generated files
+**/doc/api/
+**/*.g.dart
+**/*.freezed.dart
+**/*.gr.dart
+**/*.config.dart
+**/*.gen.dart
+**/*.mocks.dart
+**/*.pb.dart
+**/*.pbenum.dart
+**/*.pbgrpc.dart
+**/*.pbjson.dart
+
+# Melos
+.melos_tool/
+.packages.generated
+
+# For packages (not applications)
+# Libraries should not include pubspec.lock
+# Uncomment for library packages:
+# **/pubspec.lock
+# Keep pubspec.lock for apps only (base_app)
+/src/packages/**/pubspec.lock
+
+# ==============================================================================
+# Android Related
+# ==============================================================================
+**/android/**/gradle-wrapper.jar
+**/android/.gradle/
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+**/android/.cxx/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# ==============================================================================
+# iOS/XCode Related
+# ==============================================================================
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/.generated/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Xcode workspace and project files
+**/ios/*.xcworkspace/
+**/ios/*.xcodeproj/
+
+# ==============================================================================
+# macOS Related
+# ==============================================================================
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Pods/
+**/xcuserdata/
+**/.symlinks/
+
+# ==============================================================================
+# Windows Related
+# ==============================================================================
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# ==============================================================================
+# Linux Related
+# ==============================================================================
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/generated_plugins.cmake
+
+# ==============================================================================
+# Web Related
+# ==============================================================================
+**/web/.dart_tool/
+
+# ==============================================================================
+# Testing & Coverage
+# ==============================================================================
+coverage/
+**/coverage/
+test/coverage/
+*.lcov
+lcov.info
+coverage.json
+.test_coverage.dart
+
+# ==============================================================================
+# Firebase & Google Services
+# ==============================================================================
+**/ios/Runner/GoogleService-Info.plist
+**/android/app/google-services.json
+**/ios/firebase_app_id_file.json
+firebase_options.dart
+
+# ==============================================================================
+# Environment & Secrets
+# ==============================================================================
+.env
+.env.*
+!.env.example
+secrets.json
+config/secrets/
+env/
+
+# ==============================================================================
+# Build & Distribution
+# ==============================================================================
+# Symbols
+app.*.symbols
+*.dSYM.zip
+*.dSYM
+
+# APK/IPA/Bundle
+*.apk
+*.aab
+*.ipa
+*.app
+
+# ==============================================================================
+# Logs & Temporary Files
+# ==============================================================================
+*.lock
+flutter_*.png
+linked_*.ds
+unlinked.ds
+unlinked_spec.ds
+
+# ==============================================================================
+# Exceptions (What TO commit)
+# ==============================================================================
+!**/ios/**/default.mode1v3
+!**/ios/**/default.mode2v3
+!**/ios/**/default.pbxuser
+!**/ios/**/default.perspectivev3
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# FVM Version Cache
+.fvm/

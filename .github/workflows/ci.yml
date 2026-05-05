@@ -1,0 +1,190 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  repository_dispatch:
+    types: [figma_publish, design_system_update]
+
+env:
+  FLUTTER_VERSION: "3.24.0"
+  DART_VERSION: "3.5.0"
+  MELOS_VERSION: "3.5.0"
+
+jobs:
+  # ─────────────────────────────────────────────
+  # Job 1: Analyze — Fast static analysis
+  # ─────────────────────────────────────────────
+  analyze:
+    name: Analyze (Dart)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: ${{ env.MELOS_VERSION }}
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Analyze
+        run: melos run analyze
+
+  # ─────────────────────────────────────────────
+  # Job 2: Lint — Strict code quality checks
+  # ─────────────────────────────────────────────
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: ${{ env.MELOS_VERSION }}
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Lint check
+        run: melos run lint
+
+  # ─────────────────────────────────────────────
+  # Job 3: Test — Unit & Widget tests with coverage
+  # ─────────────────────────────────────────────
+  test:
+    name: Test (Coverage)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: ${{ env.MELOS_VERSION }}
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Run tests with coverage
+        run: melos run test:coverage
+
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v4
+        if: always()
+        with:
+          files: |
+            src/packages/*/coverage/lcov.info
+          fail_ci_if_error: false
+          verbose: true
+
+  # ─────────────────────────────────────────────
+  # Job 4: Build — Matrix builds for multiple packages
+  # ─────────────────────────────────────────────
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - core_design_system
+          - core_configuration
+          - core_domain
+          - core_navigation
+          - core_firebase
+          - core_localization
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: ${{ env.MELOS_VERSION }}
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Build package: ${{ matrix.package }}
+        run: |
+          melos exec --scope="*${{ matrix.package }}" -- flutter build apk --debug
+
+      - name: Upload debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk-${{ matrix.package }}
+          path: src/packages/${{ matrix.package }}/build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 7
+
+  # ─────────────────────────────────────────────
+  # Job 5: Widgetbook — Generate component catalog
+  # ─────────────────────────────────────────────
+  widgetbook:
+    name: Widgetbook
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+
+      - name: Setup Melos
+        uses: looh16/melos_action@master
+        with:
+          version: ${{ env.MELOS_VERSION }}
+
+      - name: Get dependencies
+        run: melos run get
+
+      - name: Generate Widgetbook
+        run: |
+          cd src/packages/core_design_system/widgetbook
+          flutter pub get
+          flutter build web --release
+
+      - name: Upload Widgetbook Web Build
+        uses: actions/upload-artifact@v4
+        with:
+          name: widgetbook
+          path: src/packages/core_design_system/widgetbook/build/web/
+          retention-days: 7

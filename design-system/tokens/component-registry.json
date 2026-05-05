@@ -1,0 +1,296 @@
+{
+  "registry_version": "1.0.0",
+  "generated_at": "2026-05-05",
+  "pipeline_branch": "feature/design-system-pipeline",
+  "total_taxonomy": 1234,
+  "total_generated": 26,
+  "coverage_pct": 2.1,
+  "components": [
+    {
+      "name": "app_address_card",
+      "file": "app_address_card.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 93,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_avatar",
+      "file": "app_avatar.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 89,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_badge",
+      "file": "app_badge.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 39,
+      "priority": "low",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_brand_info_block",
+      "file": "app_brand_info_block.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 102,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_button",
+      "file": "app_button.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 82,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_checkbox",
+      "file": "app_checkbox.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 77,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_chip_badge",
+      "file": "app_chip_badge.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 38,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_divider",
+      "file": "app_divider.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 28,
+      "priority": "low",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_drawer",
+      "file": "app_drawer.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 70,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_dropdown",
+      "file": "app_dropdown.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 66,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_filter_chip_group",
+      "file": "app_filter_chip_group.dart",
+      "category": "molecule",
+      "level": "molecule",
+      "loc": 53,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_flash_sale_banner",
+      "file": "app_flash_sale_banner.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 133,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_form_field",
+      "file": "app_form_field.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 133,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_icon_button",
+      "file": "app_icon_button.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 48,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_modal",
+      "file": "app_modal.dart",
+      "category": "organism",
+      "level": "organism",
+      "loc": 132,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_payment_method_card",
+      "file": "app_payment_method_card.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 93,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_quantity_selector",
+      "file": "app_quantity_selector.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 117,
+      "priority": "high",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_rating_stars",
+      "file": "app_rating_stars.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 61,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_search_bar",
+      "file": "app_search_bar.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 76,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_skeleton",
+      "file": "app_skeleton.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 98,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_slider",
+      "file": "app_slider.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 43,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_sort_dropdown",
+      "file": "app_sort_dropdown.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 82,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_step_indicator",
+      "file": "app_step_indicator.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 74,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_tab_bar",
+      "file": "app_tab_bar.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 56,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_texts",
+      "file": "app_texts.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 66,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    },
+    {
+      "name": "app_toggle",
+      "file": "app_toggle.dart",
+      "category": "atom",
+      "level": "atom",
+      "loc": 51,
+      "priority": "medium",
+      "status": "generated",
+      "issues": []
+    }
+  ],
+  "next_batch_priority": [
+    "cta_button",
+    "xu",
+    "tang_kem",
+    "icon_cart",
+    "icon_notification",
+    "icon_search",
+    "input_text",
+    "input_password",
+    "input_phone",
+    "bottom_nav",
+    "app_bar"
+  ],
+  "statistics": {
+    "by_category": {
+      "atom": 24,
+      "molecule": 1,
+      "organism": 1
+    },
+    "by_priority": {
+      "high": 7,
+      "medium": 16,
+      "low": 3
+    },
+    "total_loc": 2000
+  }
+}

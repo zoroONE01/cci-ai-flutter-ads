@@ -1,0 +1,18 @@
+# Flutter
+.dart_tool/
+build/
+.packages
+
+# Generated localization files
+lib/gen/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

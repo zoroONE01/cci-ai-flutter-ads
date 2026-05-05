@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="cci_primary">#F21E78</color>
+  <color name="cci_secondary">#9747FF</color>
+  <color name="cci_ctaOrange">#FF810A</color>
+  <color name="cci_surface">#F5F7FD</color>
+  <color name="cci_textPrimary">#202020</color>
+  <color name="cci_textSecondary">#636363</color>
+  <color name="cci_white">#FFFFFF</color>
+  <color name="cci_black">#000000</color>
+</resources>

@@ -1,0 +1,51 @@
+name: base_app
+description: "Base Flutter application template following Clean Architecture"
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Workspace packages
+  core:
+    path: ../../packages/core
+  core_domain:
+    path: ../../packages/core_domain
+  core_design_system:
+    path: ../../packages/core_design_system
+  core_configuration:
+    path: ../../packages/core_configuration
+  core_localization:
+    path: ../../packages/core_localization
+  core_firebase:
+    path: ../../packages/core_firebase
+
+  # State Management & Dependency Injection
+  flutter_riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.3
+  hooks_riverpod: ^3.0.3
+  flutter_hooks: ^0.21.3
+
+  # Navigation
+  go_router: ^17.0.0
+
+  # Utilities
+  equatable: ^2.0.7
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.6.0
+  riverpod_generator: ^3.0.3
+  freezed: ^3.2.3
+  json_serializable: ^6.11.1
+
+flutter:
+  uses-material-design: true

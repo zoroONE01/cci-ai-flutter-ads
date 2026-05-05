@@ -1,0 +1,56 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  AppColors._();
+
+  static const Color primary = Color(0xFFF21E78);
+  static const Color secondary = Color(0xFF9747FF);
+  static const Color ctaOrange = Color(0xFFFF810A);
+  static const Color accentPink = Color(0xFFFF379B);
+  static const Color secondaryWarm = Color(0xFFF26922);
+  static const Color primaryBlue = Color(0xFF0079C0);
+  static const Color warning = Color(0xFFFFE500);
+  static const Color brandWarm = Color(0xFFFF6400);
+  static const Color brandTintedPink = Color(0xFFFFE9FD);
+  static const Color brandTintedCyan = Color(0xFFD1F4FF);
+  static const Color brandDarkPink = Color(0xFFAE0258);
+  static const Color brandRose = Color(0xFFFF50C8);
+  static const Color brandTeal = Color(0xFF00A59B);
+  static const Color brandSky = Color(0xFF10AAFF);
+  static const Color textPrimary = Color(0xFF202020);
+  static const Color textSecondary = Color(0xFF404040);
+  static const Color textTertiary = Color(0xFF636363);
+  static const Color textMuted = Color(0xFF67686C);
+  static const Color textPlaceholder = Color(0xFF9C9C9C);
+  static const Color textDisabled = Color(0xFFB6B6B6);
+  static const Color textDark = Color(0xFF231F20);
+  static const Color textDarkSecondary = Color(0xFF464646);
+  static const Color textDarkMuted = Color(0xFF616264);
+  static const Color textDarkTertiary = Color(0xFF626366);
+  static const Color textInverse = Color(0xFF000000);
+  static const Color surfaceDefault = Color(0xFFF5F7FD);
+  static const Color surfaceSubtle = Color(0xFFF8F8F8);
+  static const Color surfaceRaised = Color(0xFFF2F2F2);
+  static const Color surfaceInverse = Color(0xFFFFFFFF);
+  static const Color gradientStart = Color(0xFF004B88);
+  static const Color gradientMid = Color(0xFF3763AE);
+  static const Color gradientMid2 = Color(0xFF2E5795);
+  static const Color gradientEnd = Color(0xFF1E417C);
+  static const Color borderDefault = Color(0xFFD9D9D9);
+  static const Color borderLight = Color(0xFFE1E1E1);
+  static const Color borderMedium = Color(0xFFCCCCCC);
+  static const Color feedbackError = Color(0xFFEE0033);
+  static const Color feedbackErrorAlt = Color(0xFFFA0101);
+  static const Color feedbackErrorDeep = Color(0xFFDC0049);
+  static const Color feedbackErrorOrange = Color(0xFFFF5624);
+  static const Color feedbackSuccess = Color(0xFF63D08C);
+  static const Color feedbackSuccessDeep = Color(0xFF008C44);
+  static const Color feedbackWarning = Color(0xFFBB8D0B);
+  static const Color feedbackWarningOrange = Color(0xFFFF7800);
+  static const Color feedbackWarningLight = Color(0xFFFF9E40);
+  static const Color feedbackInfo = Color(0xFF25A8E0);
+  static const Color feedbackInfoDark = Color(0xFF0A70B8);
+  static const Color feedbackInfoNavy = Color(0xFF06519F);
+  static const Color feedbackInfoLight = Color(0xFF5BB0FF);
+  static const Color feedbackInfoSky = Color(0xFF009BFF);
+}

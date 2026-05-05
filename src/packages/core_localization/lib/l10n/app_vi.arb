@@ -1,0 +1,266 @@
+{
+  "@@locale": "vi",
+  "appName": "Flutter Base Source",
+  "@appName": {
+    "description": "Tên ứng dụng"
+  },
+  "welcome": "Chào mừng",
+  "@welcome": {
+    "description": "Lời chào mừng"
+  },
+  "hello": "Xin chào {name}",
+  "@hello": {
+    "description": "Lời chào với tên người dùng",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  "login": "Đăng nhập",
+  "@login": {
+    "description": "Nút đăng nhập"
+  },
+  "logout": "Đăng xuất",
+  "@logout": {
+    "description": "Nút đăng xuất"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Nhãn trường email"
+  },
+  "password": "Mật khẩu",
+  "@password": {
+    "description": "Nhãn trường mật khẩu"
+  },
+  "forgotPassword": "Quên mật khẩu?",
+  "@forgotPassword": {
+    "description": "Liên kết quên mật khẩu"
+  },
+  "signUp": "Đăng ký",
+  "@signUp": {
+    "description": "Nút đăng ký"
+  },
+  "confirmPassword": "Xác nhận mật khẩu",
+  "@confirmPassword": {
+    "description": "Nhãn trường xác nhận mật khẩu"
+  },
+  "firstName": "Tên",
+  "@firstName": {
+    "description": "Nhãn trường tên"
+  },
+  "lastName": "Họ",
+  "@lastName": {
+    "description": "Nhãn trường họ"
+  },
+  "submit": "Gửi",
+  "@submit": {
+    "description": "Nút gửi"
+  },
+  "cancel": "Hủy",
+  "@cancel": {
+    "description": "Nút hủy"
+  },
+  "save": "Lưu",
+  "@save": {
+    "description": "Nút lưu"
+  },
+  "delete": "Xóa",
+  "@delete": {
+    "description": "Nút xóa"
+  },
+  "edit": "Sửa",
+  "@edit": {
+    "description": "Nút sửa"
+  },
+  "search": "Tìm kiếm",
+  "@search": {
+    "description": "Placeholder tìm kiếm"
+  },
+  "settings": "Cài đặt",
+  "@settings": {
+    "description": "Tiêu đề màn hình cài đặt"
+  },
+  "profile": "Hồ sơ",
+  "@profile": {
+    "description": "Tiêu đề màn hình hồ sơ"
+  },
+  "language": "Ngôn ngữ",
+  "@language": {
+    "description": "Nhãn cài đặt ngôn ngữ"
+  },
+  "theme": "Giao diện",
+  "@theme": {
+    "description": "Nhãn cài đặt giao diện"
+  },
+  "darkMode": "Chế độ tối",
+  "@darkMode": {
+    "description": "Nhãn chế độ tối"
+  },
+  "lightMode": "Chế độ sáng",
+  "@lightMode": {
+    "description": "Nhãn chế độ sáng"
+  },
+  "loading": "Đang tải...",
+  "@loading": {
+    "description": "Văn bản đang tải"
+  },
+  "error": "Lỗi",
+  "@error": {
+    "description": "Thông báo lỗi chung"
+  },
+  "success": "Thành công",
+  "@success": {
+    "description": "Thông báo thành công chung"
+  },
+  "retry": "Thử lại",
+  "@retry": {
+    "description": "Nút thử lại"
+  },
+  "ok": "Đồng ý",
+  "@ok": {
+    "description": "Nút đồng ý"
+  },
+  "yes": "Có",
+  "@yes": {
+    "description": "Nút có"
+  },
+  "no": "Không",
+  "@no": {
+    "description": "Nút không"
+  },
+  "errorInvalidEmail": "Địa chỉ email không hợp lệ",
+  "@errorInvalidEmail": {
+    "description": "Thông báo lỗi email không hợp lệ"
+  },
+  "errorPasswordTooShort": "Mật khẩu phải có ít nhất {minLength} ký tự",
+  "@errorPasswordTooShort": {
+    "description": "Thông báo lỗi mật khẩu quá ngắn",
+    "placeholders": {
+      "minLength": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "errorPasswordsDoNotMatch": "Mật khẩu không khớp",
+  "@errorPasswordsDoNotMatch": {
+    "description": "Thông báo lỗi mật khẩu không khớp"
+  },
+  "errorRequiredField": "Trường này là bắt buộc",
+  "@errorRequiredField": {
+    "description": "Thông báo lỗi trường bắt buộc"
+  },
+  "errorNetworkConnection": "Lỗi kết nối mạng. Vui lòng kiểm tra kết nối internet của bạn.",
+  "@errorNetworkConnection": {
+    "description": "Thông báo lỗi kết nối mạng"
+  },
+  "errorServerError": "Lỗi máy chủ. Vui lòng thử lại sau.",
+  "@errorServerError": {
+    "description": "Thông báo lỗi máy chủ"
+  },
+  "errorUnauthorized": "Chưa được ủy quyền. Vui lòng đăng nhập lại.",
+  "@errorUnauthorized": {
+    "description": "Thông báo lỗi chưa được ủy quyền"
+  },
+  "confirmDelete": "Bạn có chắc chắn muốn xóa mục này không?",
+  "@confirmDelete": {
+    "description": "Thông báo xác nhận xóa"
+  },
+  "itemsCount": "{count, plural, =0{Không có mục} =1{1 mục} other{{count} mục}}",
+  "@itemsCount": {
+    "description": "Hiển thị số lượng mục",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "updatedAt": "Cập nhật lúc {date}",
+  "@updatedAt": {
+    "description": "Dấu thời gian cập nhật cuối",
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      }
+    }
+  },
+  "baseApp": "Base App",
+  "@baseApp": {
+    "description": "Tiêu đề ứng dụng"
+  },
+  "welcomeToBaseApp": "Chào mừng đến với Base App",
+  "@welcomeToBaseApp": {
+    "description": "Lời chào mừng cho base app"
+  },
+  "baseAppDescription": "Đây là một template ứng dụng Flutter theo nguyên tắc Clean Architecture với cấu hình môi trường.",
+  "@baseAppDescription": {
+    "description": "Mô tả về base app"
+  },
+  "cleanArchitecture": "Kiến trúc sạch",
+  "@cleanArchitecture": {
+    "description": "Tiêu đề kiến trúc sạch"
+  },
+  "cleanArchitectureDescription": "Được tổ chức với sự phân tách rõ ràng các mối quan tâm",
+  "@cleanArchitectureDescription": {
+    "description": "Mô tả về kiến trúc sạch"
+  },
+  "modularStructure": "Cấu trúc mô-đun",
+  "@modularStructure": {
+    "description": "Tiêu đề cấu trúc mô-đun"
+  },
+  "modularStructureDescription": "Được xây dựng với các package có thể tái sử dụng",
+  "@modularStructureDescription": {
+    "description": "Mô tả về cấu trúc mô-đun"
+  },
+  "bestPractices": "Thực hành tốt nhất",
+  "@bestPractices": {
+    "description": "Tiêu đề thực hành tốt nhất"
+  },
+  "bestPracticesDescription": "Tuân theo các quy ước của Flutter và Dart",
+  "@bestPracticesDescription": {
+    "description": "Mô tả về thực hành tốt nhất"
+  },
+  "environmentConfiguration": "Cấu hình môi trường",
+  "@environmentConfiguration": {
+    "description": "Tiêu đề phần cấu hình môi trường"
+  },
+  "flavor": "Phiên bản",
+  "@flavor": {
+    "description": "Nhãn phiên bản"
+  },
+  "appNameLabel": "Tên ứng dụng",
+  "@appNameLabel": {
+    "description": "Nhãn tên ứng dụng"
+  },
+  "apiUrl": "API URL",
+  "@apiUrl": {
+    "description": "Nhãn API URL"
+  },
+  "apiTimeout": "API Timeout",
+  "@apiTimeout": {
+    "description": "Nhãn API timeout"
+  },
+  "logging": "Ghi log",
+  "@logging": {
+    "description": "Nhãn ghi log"
+  },
+  "analytics": "Phân tích",
+  "@analytics": {
+    "description": "Nhãn phân tích"
+  },
+  "crashlytics": "Crashlytics",
+  "@crashlytics": {
+    "description": "Nhãn Crashlytics"
+  },
+  "enabled": "Đã bật",
+  "@enabled": {
+    "description": "Trạng thái đã bật"
+  },
+  "disabled": "Đã tắt",
+  "@disabled": {
+    "description": "Trạng thái đã tắt"
+  }
+}
